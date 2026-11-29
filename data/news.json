@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "“비싸야 팔린다” 60만원 케이크 등장…‘럭셔리’ 케이크 전쟁[미담:味談]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002729713"
+      "title": "김범수 무죄 확정에 새출발 다짐한 카카오…AI 사업 가속화할까",
+      "url": "https://n.news.naver.com/mnews/article/001/0016469116"
     },
     {
-      "title": "오픈AI, 애플에 맞소송…\"공급망 압박·고용 계약으로 하드웨어 진출 방해\"",
-      "url": "https://n.news.naver.com/mnews/article/138/0002250206"
+      "title": "홈플러스, 영업 중단·재개 반복에 석 달 새 2천200여명 퇴사",
+      "url": "https://n.news.naver.com/mnews/article/001/0016469100"
     },
     {
-      "title": "코인거래소 지분 20% 제한법에…“재산권 침해” 논란",
-      "url": "https://n.news.naver.com/mnews/article/082/0001409279"
+      "title": "\"부담금 감당 못해 쫓겨날 판\"…분당 재건축 주민 200명 재초환 폐지 촉구(종합)",
+      "url": "https://n.news.naver.com/mnews/article/003/0014350756"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001538575"
+      "title": "주식 투자자 10명 중 7명 ‘손실권’…석 달 새 29%P 급증",
+      "url": "https://n.news.naver.com/mnews/article/005/0001887972"
     },
     {
-      "title": "CJ올리브영, K뷰티 인디브랜드 10곳 국내외 판로 지원",
-      "url": "https://n.news.naver.com/mnews/article/014/0005610794"
+      "title": "美는 왜 한국 자동차·반도체·석유화학을 지목했나 [15% 방어전②]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014350390"
     },
     {
-      "title": "iM뱅크, 지역재투자 평가 최우수… 제도 개선·인센티브 강화 추진",
-      "url": "https://n.news.naver.com/mnews/article/088/0001042705"
+      "title": "이해욱 DL그룹 회장, 밤 10시 직원 400명 호출…또 '갑질' 논란",
+      "url": "https://n.news.naver.com/mnews/article/088/0001042832"
     },
     {
-      "title": "‘삼전 레버리지 -15%’ 차트에 울먹인 전문가 “주변에서 안 좋은 소식이…” [내가샀다]",
-      "url": "https://n.news.naver.com/mnews/article/081/0003703903"
+      "title": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개…‘로봇 손’ 기술에 승부수",
+      "url": "https://n.news.naver.com/mnews/article/081/0003704132"
     },
     {
-      "title": "‘눈덩이 이자’가 굴러온다",
-      "url": "https://n.news.naver.com/mnews/article/081/0003703654"
+      "title": "\"고등어 한 마리에 1만2천원?\"…장 보러 갔다가 '화들짝'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001274318"
     },
     {
-      "title": "금감원, 이나인페이 해킹 사고 현장점검…피해 규모 파악 중",
-      "url": "https://n.news.naver.com/mnews/article/003/0014349643"
+      "title": "대형 화물차 세대교체… ‘AI 기사’로 인력 공백 메운다 [S스토리-무인 물류 시대 여는 ‘자율주행 트럭’]",
+      "url": "https://n.news.naver.com/mnews/article/022/0004178916"
     },
     {
-      "title": "국민연금 1∼9월 국내주식 수익률 66%…상반기 견주면 반토막",
-      "url": "https://n.news.naver.com/mnews/article/028/0002834349"
+      "title": "BGF리테일, 중기부 선정 상생 2관왕…사업영역 보호·동반성장 성과",
+      "url": "https://n.news.naver.com/mnews/article/421/0009315762"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1343.53,
-      "change": 0.56,
-      "change_pct": 0.04
+      "value": 1333.9,
+      "change": -9.63,
+      "change_pct": -0.72
     }
   },
   "gold": {
-    "price_usd": 3668.5,
-    "price_krw": 4928739,
-    "change": 132.7,
-    "change_pct": 3.75
+    "price_usd": 3639.6,
+    "price_krw": 4854862,
+    "change": 103.8,
+    "change_pct": 2.94
   },
-  "updated": "2026-11-28 11:58",
+  "updated": "2026-11-29 10:43",
   "error": null
 }
