@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "김범수 무죄 확정에 새출발 다짐한 카카오…AI 사업 가속화할까",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469116"
+      "title": "신세계 계열분리 핵심 ‘신세계몰’ 내달 1일 독립 법인 출범",
+      "url": "https://n.news.naver.com/mnews/article/016/0002730239"
     },
     {
-      "title": "홈플러스, 영업 중단·재개 반복에 석 달 새 2천200여명 퇴사",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469100"
+      "title": "유튜브·G마켓 '맞손'…첫 오픈마켓 연동에 '유튜버' 수익 늘까",
+      "url": "https://n.news.naver.com/mnews/article/018/0006417260"
     },
     {
-      "title": "\"부담금 감당 못해 쫓겨날 판\"…분당 재건축 주민 200명 재초환 폐지 촉구(종합)",
-      "url": "https://n.news.naver.com/mnews/article/003/0014350756"
+      "title": "10월 소비 4.2% 급감, 6년3개월 만에 최대 낙폭…생산·소비·투자 두 달 만에 ‘트리플 감소’(종합)",
+      "url": "https://n.news.naver.com/mnews/article/277/0005849414"
     },
     {
-      "title": "주식 투자자 10명 중 7명 ‘손실권’…석 달 새 29%P 급증",
-      "url": "https://n.news.naver.com/mnews/article/005/0001887972"
+      "title": "현대차, '새만금 밸리 의료체계 구축·피지컬 AI 연구' 전북대병원과 맞손",
+      "url": "https://n.news.naver.com/mnews/article/003/0014352661"
     },
     {
-      "title": "美는 왜 한국 자동차·반도체·석유화학을 지목했나 [15% 방어전②]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014350390"
+      "title": "\"금리 뛰는데 1.4조 늘어\"… 당국, ‘10년 고정 주담대’ 띄우고 규제완화 검토",
+      "url": "https://n.news.naver.com/mnews/article/029/0003061667"
     },
     {
-      "title": "이해욱 DL그룹 회장, 밤 10시 직원 400명 호출…또 '갑질' 논란",
-      "url": "https://n.news.naver.com/mnews/article/088/0001042832"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/055/0001406665"
     },
     {
-      "title": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개…‘로봇 손’ 기술에 승부수",
-      "url": "https://n.news.naver.com/mnews/article/081/0003704132"
+      "title": "거래소 ‘시총미달·동전주 상폐’ 기준 대폭 완화… ‘흑자 상폐’ 구제된다",
+      "url": "https://n.news.naver.com/mnews/article/011/0004687253"
     },
     {
-      "title": "\"고등어 한 마리에 1만2천원?\"…장 보러 갔다가 '화들짝'",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274318"
+      "title": "셀트리온, 中 쑤저우에 오픈이노베이션센터 설립…“신약 협력망 구축”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004687494"
     },
     {
-      "title": "대형 화물차 세대교체… ‘AI 기사’로 인력 공백 메운다 [S스토리-무인 물류 시대 여는 ‘자율주행 트럭’]",
-      "url": "https://n.news.naver.com/mnews/article/022/0004178916"
+      "title": "롯데, 서울·부산서 ‘잡카페’ 개최… 내달 1일부터 수시채용",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208165"
     },
     {
-      "title": "BGF리테일, 중기부 선정 상생 2관왕…사업영역 보호·동반성장 성과",
-      "url": "https://n.news.naver.com/mnews/article/421/0009315762"
+      "title": "코스피, 5000포인트 회복… AI 투심 회복·증안펀드 기대",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208113"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 4915.68,
-      "change": 204.47,
-      "change_pct": 4.34
+      "value": 5089.86,
+      "change": 174.18,
+      "change_pct": 3.54
     },
     "kosdaq": {
-      "value": 708.99,
-      "change": 53.28,
-      "change_pct": 8.13
+      "value": 728.8,
+      "change": 19.81,
+      "change_pct": 2.79
     },
     "nasdaq": {
       "value": 24129.5,
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1333.9,
-      "change": -9.63,
-      "change_pct": -0.72
+      "value": 1337.48,
+      "change": -6.05,
+      "change_pct": -0.45
     }
   },
   "gold": {
-    "price_usd": 3639.6,
-    "price_krw": 4854862,
-    "change": 103.8,
-    "change_pct": 2.94
+    "price_usd": 3692.5,
+    "price_krw": 4938644,
+    "change": 52.9,
+    "change_pct": 1.45
   },
-  "updated": "2026-11-29 10:43",
+  "updated": "2026-11-30 11:15",
   "error": null
 }
