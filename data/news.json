@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "신세계 계열분리 핵심 ‘신세계몰’ 내달 1일 독립 법인 출범",
-      "url": "https://n.news.naver.com/mnews/article/016/0002730239"
+      "title": "유진투자증권, 다올투자증권 3천억에 인수…2년 내 합병 추진",
+      "url": "https://n.news.naver.com/mnews/article/008/0005449132"
     },
     {
-      "title": "유튜브·G마켓 '맞손'…첫 오픈마켓 연동에 '유튜버' 수익 늘까",
-      "url": "https://n.news.naver.com/mnews/article/018/0006417260"
+      "title": "세아그룹, 서한석·조영빈 부사장 승진…“불확실성 대응”",
+      "url": "https://n.news.naver.com/mnews/article/081/0003704976"
     },
     {
-      "title": "10월 소비 4.2% 급감, 6년3개월 만에 최대 낙폭…생산·소비·투자 두 달 만에 ‘트리플 감소’(종합)",
-      "url": "https://n.news.naver.com/mnews/article/277/0005849414"
+      "title": "11월 수출 1216.4억 달러 ‘역대 최대’…반도체 비중 50% 돌파",
+      "url": "https://n.news.naver.com/mnews/article/011/0004687932"
     },
     {
-      "title": "현대차, '새만금 밸리 의료체계 구축·피지컬 AI 연구' 전북대병원과 맞손",
-      "url": "https://n.news.naver.com/mnews/article/003/0014352661"
+      "title": "토스뱅크, 퇴직연금 정기예금 공급...\"1년 만기 연 3.75%\"",
+      "url": "https://n.news.naver.com/mnews/article/014/0005612458"
     },
     {
-      "title": "\"금리 뛰는데 1.4조 늘어\"… 당국, ‘10년 고정 주담대’ 띄우고 규제완화 검토",
-      "url": "https://n.news.naver.com/mnews/article/029/0003061667"
+      "title": "포카리·요플레도 못버텼다…동아오츠카·빙그레, 제품 가격 인상(종합)",
+      "url": "https://n.news.naver.com/mnews/article/277/0005850298"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/055/0001406665"
+      "title": "코인거래소 지분 제한? 경제계 \"사후 규제, 재산권 제약\" 우려",
+      "url": "https://n.news.naver.com/mnews/article/008/0005448845"
     },
     {
-      "title": "거래소 ‘시총미달·동전주 상폐’ 기준 대폭 완화… ‘흑자 상폐’ 구제된다",
-      "url": "https://n.news.naver.com/mnews/article/011/0004687253"
+      "title": "서기원 KB국민은행장 후보 “고객에 방점…모든 곳에서 선택 받을 것”",
+      "url": "https://n.news.naver.com/mnews/article/022/0004179449"
     },
     {
-      "title": "셀트리온, 中 쑤저우에 오픈이노베이션센터 설립…“신약 협력망 구축”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004687494"
+      "title": "계열사 합병가액 '시가→공정가액'…외부평가·공시 강화",
+      "url": "https://n.news.naver.com/mnews/article/014/0005612451"
     },
     {
-      "title": "롯데, 서울·부산서 ‘잡카페’ 개최… 내달 1일부터 수시채용",
-      "url": "https://n.news.naver.com/mnews/article/366/0001208165"
+      "title": "박종복 은행연합회장 취임…\"신뢰·미래·혁신으로 새로운 항로 개척\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014355497"
     },
     {
-      "title": "코스피, 5000포인트 회복… AI 투심 회복·증안펀드 기대",
-      "url": "https://n.news.naver.com/mnews/article/366/0001208113"
+      "title": "벤처천억기업 첫 1000개 돌파…매출 280조 '재계 3위' 규모",
+      "url": "https://n.news.naver.com/mnews/article/421/0009320644"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5089.86,
-      "change": 174.18,
-      "change_pct": 3.54
+      "value": 5284.58,
+      "change": 63.41,
+      "change_pct": 1.21
     },
     "kosdaq": {
-      "value": 728.8,
-      "change": 19.81,
-      "change_pct": 2.79
+      "value": 731.72,
+      "change": -4.83,
+      "change_pct": -0.66
     },
     "nasdaq": {
-      "value": 24129.5,
-      "change": 543.7,
-      "change_pct": 2.31
+      "value": 24479.21,
+      "change": 349.71,
+      "change_pct": 1.45
     },
     "usdkrw": {
-      "value": 1337.48,
-      "change": -6.05,
-      "change_pct": -0.45
+      "value": 1325.0,
+      "change": -6.47,
+      "change_pct": -0.49
     }
   },
   "gold": {
-    "price_usd": 3692.5,
-    "price_krw": 4938644,
-    "change": 52.9,
-    "change_pct": 1.45
+    "price_usd": 3680.9,
+    "price_krw": 4877192,
+    "change": 15.1,
+    "change_pct": 0.41
   },
-  "updated": "2026-11-30 11:15",
+  "updated": "2026-12-01 18:36",
   "error": null
 }
