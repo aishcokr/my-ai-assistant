@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "유진투자증권, 다올투자증권 3천억에 인수…2년 내 합병 추진",
-      "url": "https://n.news.naver.com/mnews/article/008/0005449132"
+      "title": "비수도권에 전기차 보조금 더 준다…‘배터리 구독 서비스’도 한시 시행",
+      "url": "https://n.news.naver.com/mnews/article/020/0003766849"
     },
     {
-      "title": "세아그룹, 서한석·조영빈 부사장 승진…“불확실성 대응”",
-      "url": "https://n.news.naver.com/mnews/article/081/0003704976"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/215/0001274760"
     },
     {
-      "title": "11월 수출 1216.4억 달러 ‘역대 최대’…반도체 비중 50% 돌파",
-      "url": "https://n.news.naver.com/mnews/article/011/0004687932"
+      "title": "NH투자증권, 퇴직연금 우수사업자 3년 연속 선정…고용부 장관상",
+      "url": "https://n.news.naver.com/mnews/article/662/0000109820"
     },
     {
-      "title": "토스뱅크, 퇴직연금 정기예금 공급...\"1년 만기 연 3.75%\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005612458"
+      "title": "호재라던 증안펀드가 불확실성 요인?...“운용 조건 비공개해야”",
+      "url": "https://n.news.naver.com/mnews/article/022/0004179763"
     },
     {
-      "title": "포카리·요플레도 못버텼다…동아오츠카·빙그레, 제품 가격 인상(종합)",
-      "url": "https://n.news.naver.com/mnews/article/277/0005850298"
+      "title": "\"떼돈 번 비결이 이거였어?\"…가족·동문까지 얽힌 200억 의혹",
+      "url": "https://n.news.naver.com/mnews/article/015/0005360891"
     },
     {
-      "title": "코인거래소 지분 제한? 경제계 \"사후 규제, 재산권 제약\" 우려",
-      "url": "https://n.news.naver.com/mnews/article/008/0005448845"
+      "title": "포스코 노사, 5개월 단체교섭 마침표…기본급 2.6% 인상",
+      "url": "https://n.news.naver.com/mnews/article/119/0003162170"
     },
     {
-      "title": "서기원 KB국민은행장 후보 “고객에 방점…모든 곳에서 선택 받을 것”",
-      "url": "https://n.news.naver.com/mnews/article/022/0004179449"
+      "title": "이 대통령 \"'집값 띄우기' 과태료 3000만 원 약해\"… 제재 강화 언급",
+      "url": "https://n.news.naver.com/mnews/article/656/0000194284"
     },
     {
-      "title": "계열사 합병가액 '시가→공정가액'…외부평가·공시 강화",
-      "url": "https://n.news.naver.com/mnews/article/014/0005612451"
+      "title": "11월 물가 7개월 만에 최저 2.7%…기름값 11% 상승",
+      "url": "https://n.news.naver.com/mnews/article/029/0003062374"
     },
     {
-      "title": "박종복 은행연합회장 취임…\"신뢰·미래·혁신으로 새로운 항로 개척\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014355497"
+      "title": "대한민국 광고대상… 이노션 ‘대상 최다’·제일기획 ‘14관왕’",
+      "url": "https://n.news.naver.com/mnews/article/009/0005772152"
     },
     {
-      "title": "벤처천억기업 첫 1000개 돌파…매출 280조 '재계 3위' 규모",
-      "url": "https://n.news.naver.com/mnews/article/421/0009320644"
+      "title": "연말 넘어 연중으로… 명동 밤 수놓는 백화점 스크린 대전",
+      "url": "https://n.news.naver.com/mnews/article/014/0005613330"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5284.58,
-      "change": 63.41,
-      "change_pct": 1.21
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 731.72,
-      "change": -4.83,
-      "change_pct": -0.66
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24479.21,
-      "change": 349.71,
-      "change_pct": 1.45
+      "value": 24595.63,
+      "change": -204.42,
+      "change_pct": -0.82
     },
     "usdkrw": {
-      "value": 1325.0,
-      "change": -6.47,
-      "change_pct": -0.49
+      "value": 1326.34,
+      "change": 2.36,
+      "change_pct": 0.18
     }
   },
   "gold": {
-    "price_usd": 3680.9,
-    "price_krw": 4877192,
-    "change": 15.1,
-    "change_pct": 0.41
+    "price_usd": 3672.3,
+    "price_krw": 4870718,
+    "change": 44.6,
+    "change_pct": 1.23
   },
-  "updated": "2026-12-01 18:36",
+  "updated": "2026-12-03 01:26",
   "error": null
 }
