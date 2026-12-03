@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "비수도권에 전기차 보조금 더 준다…‘배터리 구독 서비스’도 한시 시행",
-      "url": "https://n.news.naver.com/mnews/article/020/0003766849"
+      "title": "가구 평균 자산 5.9억…금융 자산 8.8% 늘었다",
+      "url": "https://n.news.naver.com/mnews/article/422/0000932533"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274760"
+      "title": "\"주식, 오전 '이 시간' 노려라\"…올해만 63억 번 고수의 조언",
+      "url": "https://n.news.naver.com/mnews/article/277/0005851738"
     },
     {
-      "title": "NH투자증권, 퇴직연금 우수사업자 3년 연속 선정…고용부 장관상",
-      "url": "https://n.news.naver.com/mnews/article/662/0000109820"
+      "title": "[속보] 차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
+      "url": "https://n.news.naver.com/mnews/article/009/0005772971"
     },
     {
-      "title": "호재라던 증안펀드가 불확실성 요인?...“운용 조건 비공개해야”",
-      "url": "https://n.news.naver.com/mnews/article/022/0004179763"
+      "title": "식약처 내년 예산 8850억 '역대 최대'…AI 식품정보시스템에 115억",
+      "url": "https://n.news.naver.com/mnews/article/277/0005851765"
     },
     {
-      "title": "\"떼돈 번 비결이 이거였어?\"…가족·동문까지 얽힌 200억 의혹",
-      "url": "https://n.news.naver.com/mnews/article/015/0005360891"
+      "title": "1년10개월만에…서울 집값 떨어졌다",
+      "url": "https://n.news.naver.com/mnews/article/009/0005773131"
     },
     {
-      "title": "포스코 노사, 5개월 단체교섭 마침표…기본급 2.6% 인상",
-      "url": "https://n.news.naver.com/mnews/article/119/0003162170"
+      "title": "최태원 장녀 최윤정 ‘그룹 사령탑’ 수펙스 입성…1년만에 부문장 승진도",
+      "url": "https://n.news.naver.com/mnews/article/009/0005772819"
     },
     {
-      "title": "이 대통령 \"'집값 띄우기' 과태료 3000만 원 약해\"… 제재 강화 언급",
-      "url": "https://n.news.naver.com/mnews/article/656/0000194284"
+      "title": "정의선 \"전기차 국내생산세액공제 감사…고객 부담 경감 모색할 것\"",
+      "url": "https://n.news.naver.com/mnews/article/469/0000969280"
     },
     {
-      "title": "11월 물가 7개월 만에 최저 2.7%…기름값 11% 상승",
-      "url": "https://n.news.naver.com/mnews/article/029/0003062374"
+      "title": "차기 하나은행장에 강성묵·하나카드 대표에 오정택 선임",
+      "url": "https://n.news.naver.com/mnews/article/005/0001888927"
     },
     {
-      "title": "대한민국 광고대상… 이노션 ‘대상 최다’·제일기획 ‘14관왕’",
-      "url": "https://n.news.naver.com/mnews/article/009/0005772152"
+      "title": "'통합 대한항공' 사장에 송보영 아시아나 대표 선임",
+      "url": "https://n.news.naver.com/mnews/article/215/0001274922"
     },
     {
-      "title": "연말 넘어 연중으로… 명동 밤 수놓는 백화점 스크린 대전",
-      "url": "https://n.news.naver.com/mnews/article/014/0005613330"
+      "title": "HD한국조선해양, 1조 규모 LNG선 3척 수주…\"연간 목표 99% 달성\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014362503"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5348.86,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 732.2,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24595.63,
-      "change": -204.42,
-      "change_pct": -0.82
+      "value": 24753.82,
+      "change": 64.81,
+      "change_pct": 0.26
     },
     "usdkrw": {
-      "value": 1326.34,
-      "change": 2.36,
-      "change_pct": 0.18
+      "value": 1318.37,
+      "change": -9.11,
+      "change_pct": -0.69
     }
   },
   "gold": {
-    "price_usd": 3672.3,
-    "price_krw": 4870718,
-    "change": 44.6,
-    "change_pct": 1.23
+    "price_usd": 3774.3,
+    "price_krw": 4975923,
+    "change": 94.8,
+    "change_pct": 2.58
   },
-  "updated": "2026-12-03 01:26",
+  "updated": "2026-12-04 05:45",
   "error": null
 }
