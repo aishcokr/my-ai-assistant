@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "\"달러-원 환율 1,270원까지 하락할 것\"씨티",
-      "url": "https://n.news.naver.com/mnews/article/374/0000547723"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/057/0001981268"
     },
     {
-      "title": "산업대출 34조원 늘어…제조·서비스업 동반 확대, 시설자금도 증가",
-      "url": "https://n.news.naver.com/mnews/article/008/0005450838"
+      "title": "독일 BSI “양자내성암호 전환 서둘러야”…고위험 시스템 우선",
+      "url": "https://n.news.naver.com/mnews/article/030/0003493302"
     },
     {
-      "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹…\"고객정보 유출 가능성 조사\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006420521"
+      "title": "OECD, 올해 한국 성장률 전망치 3.8%·내년 3.1%로 상향…잠재성장률도 2%대 반등 전망",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852319"
     },
     {
-      "title": "CJ, 제일제당 부문 대표에 박린·김대현... 중앙일보 인수엔 이석준 전진 배치",
-      "url": "https://n.news.naver.com/mnews/article/469/0000969597"
+      "title": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
+      "url": "https://n.news.naver.com/mnews/article/001/0016481951"
     },
     {
-      "title": "충청권 최고 70층'한화포레나 천안아산역' 오피스텔 전환 완료",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451034"
+      "title": "전국 주유소 기름값 29주 연속 하락…서울 휘발유 1898원",
+      "url": "https://n.news.naver.com/mnews/article/023/0004013620"
     },
     {
-      "title": "LG이노텍 남형기 사업담당, 무역의날 산업포장",
-      "url": "https://n.news.naver.com/mnews/article/001/0016480910"
+      "title": "운전석 텅 빈 아이오닉 5 달린다…모셔널, 美 로보택시 상용화",
+      "url": "https://n.news.naver.com/mnews/article/018/0006420087"
     },
     {
-      "title": "10년 철도망 신규사업 103.6조 역대 최대…GTX-D·E·F 담겼다(종합)",
-      "url": "https://n.news.naver.com/mnews/article/421/0009327196"
+      "title": "기름때 묻은 車공장은 옛말…GV90 제조 현장 '대변신' [현장+]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005361823"
     },
     {
-      "title": "현대차 모셔널, 미국서 완전 무인 로보택시 상용화",
-      "url": "https://n.news.naver.com/mnews/article/052/0002442264"
+      "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+      "url": "https://n.news.naver.com/mnews/article/055/0001408018"
     },
     {
-      "title": "AI발 암호 위협까지 본격화하나…한국도 ‘양자내성암호 전환’ 속도 내야 지적",
-      "url": "https://n.news.naver.com/mnews/article/032/0003487075"
+      "title": "삼성증권, 정보유출 고객에 인당 3만 원·보상보험 지원",
+      "url": "https://n.news.naver.com/mnews/article/052/0002442234"
     },
     {
-      "title": "21만원 찍었던 삼전 18만원대로 추락…'오픈AI 쇼크'에 코스피 5% 급락",
-      "url": "https://n.news.naver.com/mnews/article/053/0000063583"
+      "title": "삼전닉스 부사장 ‘수출 1조달러’ 훈장",
+      "url": "https://n.news.naver.com/mnews/article/021/0002837708"
     }
   ],
   "stocks": {
@@ -53,22 +53,22 @@
       "change_pct": -5.92
     },
     "nasdaq": {
-      "value": 24773.02,
-      "change": 84.01,
-      "change_pct": 0.34
+      "value": 24186.78,
+      "change": -586.24,
+      "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1322.83,
-      "change": -2.75,
-      "change_pct": -0.21
+      "value": 1316.39,
+      "change": -9.19,
+      "change_pct": -0.69
     }
   },
   "gold": {
-    "price_usd": 3664.6,
-    "price_krw": 4847642,
-    "change": -106.3,
-    "change_pct": -2.82
+    "price_usd": 3820.1,
+    "price_krw": 5028741,
+    "change": 49.2,
+    "change_pct": 1.3
   },
-  "updated": "2026-12-04 19:27",
+  "updated": "2026-12-05 11:42",
   "error": null
 }
