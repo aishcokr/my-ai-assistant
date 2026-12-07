@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "푸딩 싣고 대한해협 105번 건넜다…세븐일레븐, 글로벌 디저트 공략",
-      "url": "https://n.news.naver.com/mnews/article/138/0002251125"
+      "title": "LH, 홀로서기 청년 800명에 입주지원금 20만원 지급",
+      "url": "https://n.news.naver.com/mnews/article/014/0005615103"
     },
     {
-      "title": "美 증시 하루 23시간 열린다…서학개미 낮에도 거래",
-      "url": "https://n.news.naver.com/mnews/article/014/0005614689"
+      "title": "6만 달러 붕괴는 전조였다…비트코인 기업발 ‘추락의 2막’ 공포",
+      "url": "https://n.news.naver.com/mnews/article/025/0003570417"
     },
     {
-      "title": "상용근로자 가구 처분가능소득, 7년 만에 첫 감소",
-      "url": "https://n.news.naver.com/mnews/article/366/0001209666"
+      "title": "CU, 2027년 가맹점 상생안 체결…간편식·냉장 디저트 강화",
+      "url": "https://n.news.naver.com/mnews/article/050/0000114217"
     },
     {
-      "title": "현대그린푸드, 10일까지 국내외 여행지 대표 메뉴 간편식 기획전",
-      "url": "https://n.news.naver.com/mnews/article/001/0016482503"
+      "title": "현대엔지니어링, 복합방수공법 건설신기술 인증…\"양생 시간 6시간으로 단축\"",
+      "url": "https://n.news.naver.com/mnews/article/079/0004217509"
     },
     {
-      "title": "비트코인 급락에 60% 가까이 손실 상태",
-      "url": "https://n.news.naver.com/mnews/article/021/0002837824"
+      "title": "관세청, '2026년 관세 고액·상습 체납자' 258명 공개...체납액 1.5조",
+      "url": "https://n.news.naver.com/mnews/article/008/0005451573"
     },
     {
-      "title": "4분기 석유 최고가격제 예산 내년에도 사용…연초까지 연장 가능성",
-      "url": "https://n.news.naver.com/mnews/article/374/0000547830"
+      "title": "LG엔솔, 사이버 공격에 글로벌 셧다운…\"순차적 생산 재개\"",
+      "url": "https://n.news.naver.com/mnews/article/008/0005451547"
     },
     {
-      "title": "‘5천피’ 탈환에도 경계감…코스피, 공매도 잔고 15조원 육박",
-      "url": "https://n.news.naver.com/mnews/article/029/0003062927"
+      "title": "수소 상용차 시장 키우려는 한국…경제성 확보가 숙제",
+      "url": "https://n.news.naver.com/mnews/article/028/0002835610"
     },
     {
-      "title": "[인터뷰] 위메프에 물렸던 31세 동갑내기, G마켓에서 ‘한입삼겹살’로 일어섰다",
-      "url": "https://n.news.naver.com/mnews/article/366/0001209632"
+      "title": "에이비엘바이오, ABL503 美 패스트트랙 지정…\"임상개발 속도\"",
+      "url": "https://n.news.naver.com/mnews/article/008/0005451505"
     },
     {
-      "title": "전세 20억에 매물도 '뚝'…'맹모'들의 성지 덮친 이주 변수",
-      "url": "https://n.news.naver.com/mnews/article/031/0001081449"
+      "title": "[속보]코스피, 급락 딛고 5300선 회복…삼전·하닉 동반 반등",
+      "url": "https://n.news.naver.com/mnews/article/018/0006421103"
     },
     {
-      "title": "현대차그룹, PV5 기술 스토리 영상으로 국내 광고상 2관왕",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451245"
+      "title": "'회사 화장실 내일부터 더 붐비겠네'…나스닥 거래시간 확 늘어난다",
+      "url": "https://n.news.naver.com/mnews/article/215/0001275140"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5241.55,
-      "change": -276.72,
-      "change_pct": -5.01
+      "value": 5237.0,
+      "change": -4.55,
+      "change_pct": -0.09
     },
     "kosdaq": {
-      "value": 711.39,
-      "change": -44.74,
-      "change_pct": -5.92
+      "value": 712.86,
+      "change": 1.47,
+      "change_pct": 0.21
     },
     "nasdaq": {
       "value": 24186.78,
@@ -58,17 +58,17 @@
       "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1322.7,
-      "change": 6.31,
-      "change_pct": 0.48
+      "value": 1314.83,
+      "change": -1.56,
+      "change_pct": -0.12
     }
   },
   "gold": {
-    "price_usd": 3783.3,
-    "price_krw": 5004170,
-    "change": 12.4,
-    "change_pct": 0.33
+    "price_usd": 3788.5,
+    "price_krw": 4981233,
+    "change": 5.2,
+    "change_pct": 0.14
   },
-  "updated": "2026-12-06 10:56",
+  "updated": "2026-12-07 11:07",
   "error": null
 }
