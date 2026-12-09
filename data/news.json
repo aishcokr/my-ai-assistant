@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "대기업 상장사 10곳 중 3곳에 총수 일가 미등기 임원…역대 최고",
-      "url": "https://n.news.naver.com/mnews/article/023/0004014088"
+      "title": "韓 기대수명 첫 84년…작년 태어난 여아 100명 중 5명은 100세까지",
+      "url": "https://n.news.naver.com/mnews/article/469/0000970347"
     },
     {
-      "title": "금리 인상에 자금 부담…아파트 분양전망 악화",
-      "url": "https://n.news.naver.com/mnews/article/081/0003707030"
+      "title": "‘알박기’로 100억 챙기고 탈세…국세청, 84명 세무조사",
+      "url": "https://n.news.naver.com/mnews/article/028/0002836041"
     },
     {
-      "title": "32세 남성 결혼 '83년생 43%→'92년생 23%…소득 높으면 3년 내 출산 2.1배",
-      "url": "https://n.news.naver.com/mnews/article/031/0001082088"
+      "title": "철도파업 D-1…노사 막판 합의할까, '노란봉투법 원청' 변수도",
+      "url": "https://n.news.naver.com/mnews/article/079/0004218266"
     },
     {
-      "title": "LG엔솔, 사이버 공격에 글로벌 생산시설 가동 중단…재개 시점 미정",
-      "url": "https://n.news.naver.com/mnews/article/082/0001410709"
+      "title": "하나금융 '그룹 기금형 퇴직연금 TFT' 출범",
+      "url": "https://n.news.naver.com/mnews/article/001/0016488202"
     },
     {
-      "title": "코오롱티슈진, ‘TG-C’ 두 번째 美 임상 3상 실패에 하한가 [Why 바이오]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004690509"
+      "title": "\"내 비트코인도 털리는 거 아냐?\"…AI 공포에 글로벌 큰손들 뭉쳤다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005452213"
     },
     {
-      "title": "韓 경제·혁신 역량, OECD 가입 30년 만에 17위→7위 '점프'…\"38개국 중 최대 상승\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014369625"
+      "title": "LG전자, 항균 소재 ‘퓨로텍’으로 농식품부 장관 표창",
+      "url": "https://n.news.naver.com/mnews/article/018/0006422561"
     },
     {
-      "title": "“폭락장에 줍줍”…김프 치솟고 국내 코인 거래대금 58%늘었다 [크립토360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002734106"
+      "title": "한국수목원정원관리원, 9년 연속 가족친화인증 획득",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690936"
     },
     {
-      "title": "커피빈코리아, ‘커피서울’로 브랜드 전환… 12월 8일부터 순차 적용",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210203"
+      "title": "삼성전자, 美 모덱서스 19조 원에 인수…AI 냉각 솔루션 글로벌 ‘초격차’ 승부수",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690893"
     },
     {
-      "title": "지커 7GT·8X·9X 내년 韓 상륙… 전기차 넘어 PHEV 제패 넘본다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005615889"
+      "title": "3분기 명목GDP 29.7% 껑충…47년만 최고",
+      "url": "https://n.news.naver.com/mnews/article/029/0003063534"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001540725"
+      "title": "디지털 온누리상품권 200만원 사면 17만원 아낀다",
+      "url": "https://n.news.naver.com/mnews/article/277/0005853852"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5328.41,
-      "change": 104.47,
-      "change_pct": 2.0
+      "value": 5278.53,
+      "change": -49.88,
+      "change_pct": -0.94
     },
     "kosdaq": {
-      "value": 729.53,
-      "change": 22.26,
-      "change_pct": 3.15
+      "value": 726.49,
+      "change": -3.04,
+      "change_pct": -0.42
     },
     "nasdaq": {
-      "value": 23826.04,
-      "change": -360.74,
-      "change_pct": -1.49
+      "value": 24026.11,
+      "change": 200.07,
+      "change_pct": 0.84
     },
     "usdkrw": {
-      "value": 1320.88,
-      "change": 4.97,
-      "change_pct": 0.38
+      "value": 1318.28,
+      "change": 6.57,
+      "change_pct": 0.5
     }
   },
   "gold": {
-    "price_usd": 3808.4,
-    "price_krw": 5030439,
-    "change": 23.6,
-    "change_pct": 0.62
+    "price_usd": 3805.0,
+    "price_krw": 5016055,
+    "change": 7.9,
+    "change_pct": 0.21
   },
-  "updated": "2026-12-08 15:55",
+  "updated": "2026-12-09 14:10",
   "error": null
 }
