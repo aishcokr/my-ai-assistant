@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "체코 스코다JS 경영진 두산에너빌리티  방문",
-      "url": "https://n.news.naver.com/mnews/article/009/0005775596"
+      "title": "이재용 장남 이지호 해군 중위, UAE 아크부대 파병 자원",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211074"
     },
     {
-      "title": "KB손보 대표에 73년생 오병주…계열사 3곳 CEO 교체",
-      "url": "https://n.news.naver.com/mnews/article/008/0005453602"
+      "title": "우리銀, 5년 변동형 주담대 금리 최대 0.36%p 인하…코픽스 기준금리 상품은 인상",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424179"
     },
     {
-      "title": "전주시, 3D 프린팅 푸드테크 연구지원센터 유치…105억 투입해 미래 식품산업 육성",
-      "url": "https://n.news.naver.com/mnews/article/629/0000560582"
+      "title": "포스코, 이웃사랑 성금 100억원 기탁[Biz & Now]",
+      "url": "https://n.news.naver.com/mnews/article/025/0003571757"
     },
     {
-      "title": "이마트, 삼성생명 지분 활용해 1조 규모 영구채 발행한다[마켓인]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006423601"
+      "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016494470"
     },
     {
-      "title": "일할 사람 줄고 부양할 노인 '급증'…50년 뒤 한국 '암울'",
-      "url": "https://n.news.naver.com/mnews/article/215/0001275716"
+      "title": "던킨 가맹점주들, 5억대 차액가맹금 반환 소송 1심 패소",
+      "url": "https://n.news.naver.com/mnews/article/018/0006423976"
     },
     {
-      "title": "국민성장펀드 내년 40조 투자…피지컬AI·로봇·AI보안 3차 프로젝트",
-      "url": "https://n.news.naver.com/mnews/article/421/0009337154"
+      "title": "외국인, 올해 내내 국내 주식 팔았다…1천800억달러 순유출",
+      "url": "https://n.news.naver.com/mnews/article/001/0016493835"
     },
     {
-      "title": "자본시장위, 국회와 입법 협력 논의…김용범 \"킹핀 과제 중심으로 검토\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005854875"
+      "title": "석유 최고가격 5개월여 만에 60원 인하…휘발유·경유 수출 완화",
+      "url": "https://n.news.naver.com/mnews/article/030/0003496141"
     },
     {
-      "title": "'책임경영' 나선 정용진, 이마트 주주환원 강화...최저배당 20% 올리고 분기배당 도입",
-      "url": "https://n.news.naver.com/mnews/article/437/0000524935"
+      "title": "'한진칼 지분 재역전' 조원태 \"꿈꾸는 사람 있고 준비된 사람 있어\"",
+      "url": "https://n.news.naver.com/mnews/article/422/0000935024"
     },
     {
-      "title": "한은 \"미국, 당분간 긴축 기조\"...추가 금리인상 나서나",
-      "url": "https://n.news.naver.com/mnews/article/052/0002444749"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000935430"
     },
     {
-      "title": "하나은행·현대모비스, 150억 출연…협력사에 3000억 지원",
-      "url": "https://n.news.naver.com/mnews/article/008/0005453572"
+      "title": "작년 일자리 24만개 증가…70세 이상 19만개 늘고, 20대 13만개 줄어",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855232"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36
     },
     "kosdaq": {
-      "value": 733.78,
-      "change": 9.15,
-      "change_pct": 1.26
+      "value": 707.88,
+      "change": -25.9,
+      "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 24063.38,
-      "change": 37.27,
-      "change_pct": 0.16
+      "value": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03
     },
     "usdkrw": {
-      "value": 1320.68,
-      "change": 3.42,
-      "change_pct": 0.26
+      "value": 1324.28,
+      "change": 7.18,
+      "change_pct": 0.55
     }
   },
   "gold": {
-    "price_usd": 3789.8,
-    "price_krw": 5005113,
-    "change": -12.0,
-    "change_pct": -0.32
+    "price_usd": 3745.3,
+    "price_krw": 4959825,
+    "change": -0.5,
+    "change_pct": -0.01
   },
-  "updated": "2026-12-10 18:04",
+  "updated": "2026-12-11 19:40",
   "error": null
 }
