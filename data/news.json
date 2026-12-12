@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "이재용 장남 이지호 해군 중위, UAE 아크부대 파병 자원",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211074"
+      "title": "업비트·빗썸, 비트코인 새 콜드월렛으로 옮긴다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005618036"
     },
     {
-      "title": "우리銀, 5년 변동형 주담대 금리 최대 0.36%p 인하…코픽스 기준금리 상품은 인상",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424179"
+      "title": "배터리 공장 87시간 올스톱…사이버 공격, 반도체 등 향한다면?",
+      "url": "https://n.news.naver.com/mnews/article/008/0005454361"
     },
     {
-      "title": "포스코, 이웃사랑 성금 100억원 기탁[Biz & Now]",
-      "url": "https://n.news.naver.com/mnews/article/025/0003571757"
-    },
-    {
-      "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016494470"
-    },
-    {
-      "title": "던킨 가맹점주들, 5억대 차액가맹금 반환 소송 1심 패소",
-      "url": "https://n.news.naver.com/mnews/article/018/0006423976"
-    },
-    {
-      "title": "외국인, 올해 내내 국내 주식 팔았다…1천800억달러 순유출",
-      "url": "https://n.news.naver.com/mnews/article/001/0016493835"
-    },
-    {
-      "title": "석유 최고가격 5개월여 만에 60원 인하…휘발유·경유 수출 완화",
-      "url": "https://n.news.naver.com/mnews/article/030/0003496141"
-    },
-    {
-      "title": "'한진칼 지분 재역전' 조원태 \"꿈꾸는 사람 있고 준비된 사람 있어\"",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935024"
+      "title": "美 대형 퇴직연금 업체 사이버 사고…9일째 고객 계좌 접속 차질",
+      "url": "https://n.news.naver.com/mnews/article/374/0000548961"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935430"
+      "url": "https://n.news.naver.com/mnews/article/052/0002445810"
     },
     {
-      "title": "작년 일자리 24만개 증가…70세 이상 19만개 늘고, 20대 13만개 줄어",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855232"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000935563"
+    },
+    {
+      "title": "웅진씽크빅, 개인정보 추가 유출…보호자·자녀 이름 등 탈취",
+      "url": "https://n.news.naver.com/mnews/article/057/0001982327"
+    },
+    {
+      "title": "이재용 장남 이지호 중위, UAE '아크부대' 파병 자원",
+      "url": "https://n.news.naver.com/mnews/article/079/0004219390"
+    },
+    {
+      "title": "이재용 장녀 이원주, 첫 직장은 구글…삼성 '경쟁자이자 고객사' 택했다",
+      "url": "https://n.news.naver.com/mnews/article/030/0003496196"
+    },
+    {
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000935397"
+    },
+    {
+      "title": "정부, 현대차와 8조5000억원 규모 미래차 전환 상생협력 추진",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855169"
     }
   ],
   "stocks": {
@@ -53,22 +53,22 @@
       "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 23334.34,
-      "change": -729.04,
-      "change_pct": -3.03
+      "value": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1324.28,
-      "change": 7.18,
-      "change_pct": 0.55
+      "value": 1323.7,
+      "change": -2.21,
+      "change_pct": -0.17
     }
   },
   "gold": {
-    "price_usd": 3745.3,
-    "price_krw": 4959825,
-    "change": -0.5,
-    "change_pct": -0.01
+    "price_usd": 3743.7,
+    "price_krw": 4955535,
+    "change": -2.1,
+    "change_pct": -0.06
   },
-  "updated": "2026-12-11 19:40",
+  "updated": "2026-12-12 19:46",
   "error": null
 }
