@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "업비트·빗썸, 비트코인 새 콜드월렛으로 옮긴다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005618036"
+      "title": "서울 여의도 삼부, 최고 59층 한강변 복합단지로 재탄생",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855573"
     },
     {
-      "title": "배터리 공장 87시간 올스톱…사이버 공격, 반도체 등 향한다면?",
-      "url": "https://n.news.naver.com/mnews/article/008/0005454361"
+      "title": "포스코그룹, 이달 차기 회장 후보추천위 가동…16일 임시이사회",
+      "url": "https://n.news.naver.com/mnews/article/030/0003496249"
     },
     {
-      "title": "美 대형 퇴직연금 업체 사이버 사고…9일째 고객 계좌 접속 차질",
-      "url": "https://n.news.naver.com/mnews/article/374/0000548961"
+      "title": "'HBM 왕좌' 맹추격…삼성, SK하닉과 점유율 격차 한자릿수로",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276027"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002445810"
+      "title": "DL이앤씨 ‘한밤 소집’ 이전엔 현실판 김 부장 있었다",
+      "url": "https://n.news.naver.com/mnews/article/056/0012311984"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935563"
+      "title": "LG디스플레이, 사람 닮은 ‘로봇 얼굴’ CES서 첫 공개",
+      "url": "https://n.news.naver.com/mnews/article/005/0001890906"
     },
     {
-      "title": "웅진씽크빅, 개인정보 추가 유출…보호자·자녀 이름 등 탈취",
-      "url": "https://n.news.naver.com/mnews/article/057/0001982327"
+      "title": "이중근 유엔한국협회장 “유엔데이 국경일 지정해야”",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777054"
     },
     {
-      "title": "이재용 장남 이지호 중위, UAE '아크부대' 파병 자원",
-      "url": "https://n.news.naver.com/mnews/article/079/0004219390"
+      "title": "4천 원 결제하려다 270만 원 날벼락…금감원, ‘스미싱 사기’ 소비자경보",
+      "url": "https://n.news.naver.com/mnews/article/056/0012312205"
     },
     {
-      "title": "이재용 장녀 이원주, 첫 직장은 구글…삼성 '경쟁자이자 고객사' 택했다",
-      "url": "https://n.news.naver.com/mnews/article/030/0003496196"
+      "title": "순자산 '빈익빈 부익부'…경기 84% 급증할 때 대구 3%↑ 그쳐",
+      "url": "https://n.news.naver.com/mnews/article/658/0000163785"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935397"
+      "title": "오픈AI, 내년 상반기 상장 추진…‘안전’ 이유로 미루더니 실적 부진에 ‘속도전’",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488676"
     },
     {
-      "title": "정부, 현대차와 8조5000억원 규모 미래차 전환 상생협력 추진",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855169"
+      "title": "석유 최고가격 60원 인하 이틀째 휘발유 4.66원↓…1700원대 진입 전망",
+      "url": "https://n.news.naver.com/mnews/article/022/0004182660"
     }
   ],
   "stocks": {
@@ -66,9 +66,9 @@
   "gold": {
     "price_usd": 3743.7,
     "price_krw": 4955535,
-    "change": -2.1,
-    "change_pct": -0.06
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-12 19:46",
+  "updated": "2026-12-13 17:55",
   "error": null
 }
