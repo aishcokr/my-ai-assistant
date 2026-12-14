@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "서울 여의도 삼부, 최고 59층 한강변 복합단지로 재탄생",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855573"
+      "title": "신혼부부, 10년 만에 처음 늘었다···맞벌이 평균소득 1억원 육박",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488859"
     },
     {
-      "title": "포스코그룹, 이달 차기 회장 후보추천위 가동…16일 임시이사회",
-      "url": "https://n.news.naver.com/mnews/article/030/0003496249"
+      "title": "오프라인 뷰티 시장 놓고 정면충돌…무신사·올리브영 갈등 격화",
+      "url": "https://n.news.naver.com/mnews/article/001/0016498189"
     },
     {
-      "title": "'HBM 왕좌' 맹추격…삼성, SK하닉과 점유율 격차 한자릿수로",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276027"
+      "title": "LIG D&A, 방사청과 ‘차세대 軍무전기’ 후속 양산 계약… 2524억원 규모",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211419"
     },
     {
-      "title": "DL이앤씨 ‘한밤 소집’ 이전엔 현실판 김 부장 있었다",
-      "url": "https://n.news.naver.com/mnews/article/056/0012311984"
+      "title": "IPARK현산, 9천375억원 규모 서울 신월7동 1구역 재개발 수주",
+      "url": "https://n.news.naver.com/mnews/article/001/0016497956"
     },
     {
-      "title": "LG디스플레이, 사람 닮은 ‘로봇 얼굴’ CES서 첫 공개",
-      "url": "https://n.news.naver.com/mnews/article/005/0001890906"
+      "title": "경제6단체 \"정년연장 입법 중단\"…청년 일자리·이중구조 우려",
+      "url": "https://n.news.naver.com/mnews/article/277/0005856081"
     },
     {
-      "title": "이중근 유엔한국협회장 “유엔데이 국경일 지정해야”",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777054"
+      "title": "우리은행, 연말까지 가계대출 중도상환해약금 전액 면제",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276138"
     },
     {
-      "title": "4천 원 결제하려다 270만 원 날벼락…금감원, ‘스미싱 사기’ 소비자경보",
-      "url": "https://n.news.naver.com/mnews/article/056/0012312205"
+      "title": "신한라이프, 공정위 '소비자중심경영' 6회 연속 지정사업자 선정",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855914"
     },
     {
-      "title": "순자산 '빈익빈 부익부'…경기 84% 급증할 때 대구 3%↑ 그쳐",
-      "url": "https://n.news.naver.com/mnews/article/658/0000163785"
+      "title": "현관문 앞까지 로봇이 ‘띵동’…GS건설·한진, 미래형 로봇 배송 개발",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777574"
     },
     {
-      "title": "오픈AI, 내년 상반기 상장 추진…‘안전’ 이유로 미루더니 실적 부진에 ‘속도전’",
-      "url": "https://n.news.naver.com/mnews/article/032/0003488676"
+      "title": "스틱인베, 6300원 주식 1만3000원에 산다…유수홀딩스 상한가",
+      "url": "https://n.news.naver.com/mnews/article/629/0000561287"
     },
     {
-      "title": "석유 최고가격 60원 인하 이틀째 휘발유 4.66원↓…1700원대 진입 전망",
-      "url": "https://n.news.naver.com/mnews/article/022/0004182660"
+      "title": "국회서 디지털자산법 토론회…대주주 지분 제한 비판",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549225"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.36
+      "value": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32
     },
     "kosdaq": {
-      "value": 707.88,
-      "change": -25.9,
-      "change_pct": -3.53
+      "value": 734.17,
+      "change": 26.29,
+      "change_pct": 3.71
     },
     "nasdaq": {
       "value": 23587.96,
@@ -58,17 +58,17 @@
       "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1323.7,
-      "change": -2.21,
-      "change_pct": -0.17
+      "value": 1326.18,
+      "change": 0.27,
+      "change_pct": 0.02
     }
   },
   "gold": {
-    "price_usd": 3743.7,
-    "price_krw": 4955535,
+    "price_usd": 3714.3,
+    "price_krw": 4925830,
     "change": 0.0,
     "change_pct": 0.0
   },
-  "updated": "2026-12-13 17:55",
+  "updated": "2026-12-14 18:12",
   "error": null
 }
