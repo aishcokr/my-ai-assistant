@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "이소영 중기부 장관, 청년 창업가 만나 격려…현장 의견 청취",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211845"
+      "title": "서남권 반도체 현장 달려간 이소영 \"투자만으로 생태계 저절로 안 생겨\"",
+      "url": "https://n.news.naver.com/mnews/article/469/0000971855"
     },
     {
-      "title": "한은 총재 \"소비자물가 상승률 2% 목표제 유지하기로\"",
-      "url": "https://n.news.naver.com/mnews/article/055/0001410668"
+      "title": "주말부부 각자 월세·초2 피아노 학원비도 공제받는다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005366577"
     },
     {
-      "title": "1인가구 비중 역대 최고 70대 비중 20% 넘어···요즘 1인가구 ‘넓게 살지만’ 주거비 부담은 커",
-      "url": "https://n.news.naver.com/mnews/article/032/0003489189"
+      "title": "금값 주저앉고 비트코인 반토막…주목 받는 새 피난처",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276399"
     },
     {
-      "title": "“인뱅에 대기업 대출 허용해야”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004693083"
+      "title": "\"한은 지방이전땐 국가 대외신인도 악영향\"",
+      "url": "https://n.news.naver.com/mnews/article/009/0005778896"
     },
     {
-      "title": "수입 전기차 구매자 10명 중 8명 \"다음 차도 전기차\"…충성도 높아져",
-      "url": "https://n.news.naver.com/mnews/article/277/0005856316"
+      "title": "최태원 \"韓 남은 시간 5년…새 성장동력 못 찾으면 성장 신화 끝\"",
+      "url": "https://n.news.naver.com/mnews/article/421/0009347855"
     },
     {
-      "title": "내년 단독주택 공시가 2.8% 오른다…서울 5%대 최대",
-      "url": "https://n.news.naver.com/mnews/article/011/0004692934"
+      "title": "갈수록 잦아지는 리튬 배터리 휴대기기 화재… “예방이 최선”",
+      "url": "https://n.news.naver.com/mnews/article/658/0000164120"
     },
     {
-      "title": "내 연금 얼마 쌓였을까…금감원, 통합연금포털 11개 기능 개선",
-      "url": "https://n.news.naver.com/mnews/article/029/0003064560"
+      "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라",
+      "url": "https://n.news.naver.com/mnews/article/001/0016503236"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/055/0001410746"
+      "title": "통합 대한항공, 항공운송 운항증명 승인 획득…통합사 출범 이상無",
+      "url": "https://n.news.naver.com/mnews/article/421/0009348598"
     },
     {
-      "title": "이스타항공, 中 현지법인 추진…2029년 매출 1조4000억 목표",
-      "url": "https://n.news.naver.com/mnews/article/009/0005778094"
+      "title": "안전벨트 조이는 금융당국…내년부터 모든 증권사 유동성 규제",
+      "url": "https://n.news.naver.com/mnews/article/119/0003167259"
     },
     {
-      "title": "에이피알 “차세대 성장동력은 의료기기”…“5년간 1만 대 판매, 국내 1위 목표”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004693052"
+      "title": "“1987년생도 대상” 국내 은행 희망퇴직 러시…AI발 인력 세대교체",
+      "url": "https://n.news.naver.com/mnews/article/021/0002840493"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5039.69,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
+      "value": 732.52,
+      "change": 0.0,
+      "change_pct": 0.0
+    },
+    "nasdaq": {
       "value": NaN,
       "change": NaN,
       "change_pct": NaN
     },
-    "nasdaq": {
-      "value": 23399.68,
-      "change": 90.93,
-      "change_pct": 0.39
-    },
     "usdkrw": {
-      "value": 1339.68,
-      "change": 16.36,
-      "change_pct": 1.24
+      "value": 1357.28,
+      "change": 34.04,
+      "change_pct": 2.57
     }
   },
   "gold": {
-    "price_usd": 3715.3,
-    "price_krw": 4977313,
-    "change": 25.7,
-    "change_pct": 0.7
+    "price_usd": 3680.8,
+    "price_krw": 4995876,
+    "change": -57.3,
+    "change_pct": -1.53
   },
-  "updated": "2026-12-16 00:08",
+  "updated": "2026-12-16 18:21",
   "error": null
 }
