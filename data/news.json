@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "서남권 반도체 현장 달려간 이소영 \"투자만으로 생태계 저절로 안 생겨\"",
-      "url": "https://n.news.naver.com/mnews/article/469/0000971855"
+      "title": "양자컴퓨터에 뚫릴라…비트코인 보안 강화 움직임 확산[크립토 레이더]",
+      "url": "https://n.news.naver.com/mnews/article/277/0005857373"
     },
     {
-      "title": "주말부부 각자 월세·초2 피아노 학원비도 공제받는다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005366577"
+      "title": "한은 '지방 이전' 움직임 반발…노조, 파업 찬반 투표 추진",
+      "url": "https://n.news.naver.com/mnews/article/422/0000937150"
     },
     {
-      "title": "금값 주저앉고 비트코인 반토막…주목 받는 새 피난처",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276399"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/437/0000525935"
     },
     {
-      "title": "\"한은 지방이전땐 국가 대외신인도 악영향\"",
-      "url": "https://n.news.naver.com/mnews/article/009/0005778896"
+      "title": "은행 연체율 10월 기준 10년 만에 최고…중소법인 다시 1%대",
+      "url": "https://n.news.naver.com/mnews/article/016/0002738069"
     },
     {
-      "title": "최태원 \"韓 남은 시간 5년…새 성장동력 못 찾으면 성장 신화 끝\"",
-      "url": "https://n.news.naver.com/mnews/article/421/0009347855"
+      "title": "기아 셀토스, 2027 인도 '올해의 차'",
+      "url": "https://n.news.naver.com/mnews/article/277/0005857592"
     },
     {
-      "title": "갈수록 잦아지는 리튬 배터리 휴대기기 화재… “예방이 최선”",
-      "url": "https://n.news.naver.com/mnews/article/658/0000164120"
+      "title": "TSMC, 애리조나 이어 텍사스에 2나노 생산 거점 마련… 30조원 투자",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212169"
     },
     {
-      "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라",
-      "url": "https://n.news.naver.com/mnews/article/001/0016503236"
+      "title": "주소 다른 무주택 주말부부, 각자 월세 냈다면…올해부터 둘 다 세액공제",
+      "url": "https://n.news.naver.com/mnews/article/022/0004183516"
     },
     {
-      "title": "통합 대한항공, 항공운송 운항증명 승인 획득…통합사 출범 이상無",
-      "url": "https://n.news.naver.com/mnews/article/421/0009348598"
+      "title": "석탄발전 9기 ‘비상전원’으로 남긴다…4∼6기는 LNG 전환",
+      "url": "https://n.news.naver.com/mnews/article/056/0012314515"
     },
     {
-      "title": "안전벨트 조이는 금융당국…내년부터 모든 증권사 유동성 규제",
-      "url": "https://n.news.naver.com/mnews/article/119/0003167259"
+      "title": "JW홀딩스, AI·로봇 자율실험실 국내 독점 사업권 확보",
+      "url": "https://n.news.naver.com/mnews/article/014/0005619990"
     },
     {
-      "title": "“1987년생도 대상” 국내 은행 희망퇴직 러시…AI발 인력 세대교체",
-      "url": "https://n.news.naver.com/mnews/article/021/0002840493"
+      "title": "교통약자 이동편의 계획·교통약자법 공청회…편의 아닌 '보장'으로",
+      "url": "https://n.news.naver.com/mnews/article/421/0009349476"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5039.69,
+      "value": 5106.83,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 732.52,
+      "value": 735.68,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 23448.5,
+      "change": 342.07,
+      "change_pct": 1.48
     },
     "usdkrw": {
-      "value": 1357.28,
-      "change": 34.04,
-      "change_pct": 2.57
+      "value": 1353.38,
+      "change": 12.49,
+      "change_pct": 0.93
     }
   },
   "gold": {
-    "price_usd": 3680.8,
-    "price_krw": 4995876,
-    "change": -57.3,
-    "change_pct": -1.53
+    "price_usd": 3684.2,
+    "price_krw": 4986122,
+    "change": -53.9,
+    "change_pct": -1.44
   },
-  "updated": "2026-12-16 18:21",
+  "updated": "2026-12-17 10:38",
   "error": null
 }
