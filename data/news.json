@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "양자컴퓨터에 뚫릴라…비트코인 보안 강화 움직임 확산[크립토 레이더]",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857373"
+      "title": "한 총리 “북극항로, 해상 공급망 다변화 기회…지역 균형발전에 중요”",
+      "url": "https://n.news.naver.com/mnews/article/056/0012315333"
     },
     {
-      "title": "한은 '지방 이전' 움직임 반발…노조, 파업 찬반 투표 추진",
-      "url": "https://n.news.naver.com/mnews/article/422/0000937150"
+      "title": "AI 거품론에 짓눌렸던 반도체주 급등…나스닥 4.14%↑",
+      "url": "https://n.news.naver.com/mnews/article/119/0003167857"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/437/0000525935"
+      "title": "HUG ‘전월세 안심신탁’ 첫 계약…매달 143만원 수익 예상",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427044"
     },
     {
-      "title": "은행 연체율 10월 기준 10년 만에 최고…중소법인 다시 1%대",
-      "url": "https://n.news.naver.com/mnews/article/016/0002738069"
+      "title": "근조화환 뜬 한은 ‘지방 이전’ 반발…與 “지켜야 할 선 있다” 경고",
+      "url": "https://n.news.naver.com/mnews/article/025/0003573251"
     },
     {
-      "title": "기아 셀토스, 2027 인도 '올해의 차'",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857592"
+      "title": "지난해 부동산서비스업 사업체 수·매출액 모두 감소",
+      "url": "https://n.news.naver.com/mnews/article/052/0002448511"
     },
     {
-      "title": "TSMC, 애리조나 이어 텍사스에 2나노 생산 거점 마련… 30조원 투자",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212169"
+      "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
+      "url": "https://n.news.naver.com/mnews/article/056/0012315397"
     },
     {
-      "title": "주소 다른 무주택 주말부부, 각자 월세 냈다면…올해부터 둘 다 세액공제",
-      "url": "https://n.news.naver.com/mnews/article/022/0004183516"
+      "title": "열성팬 일본 몰려가… 색동 날개의 마지막 비행",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016052"
     },
     {
-      "title": "석탄발전 9기 ‘비상전원’으로 남긴다…4∼6기는 LNG 전환",
-      "url": "https://n.news.naver.com/mnews/article/056/0012314515"
+      "title": "육아휴직자 28만명 역대 최대…3명 중 1명은 아빠",
+      "url": "https://n.news.naver.com/mnews/article/025/0003573353"
     },
     {
-      "title": "JW홀딩스, AI·로봇 자율실험실 국내 독점 사업권 확보",
-      "url": "https://n.news.naver.com/mnews/article/014/0005619990"
+      "title": "아시아나항공 품은 ‘통합 대한항공’ 인천공항서 공식 출범",
+      "url": "https://n.news.naver.com/mnews/article/032/0003489596"
     },
     {
-      "title": "교통약자 이동편의 계획·교통약자법 공청회…편의 아닌 '보장'으로",
-      "url": "https://n.news.naver.com/mnews/article/421/0009349476"
+      "title": "떨어뜨린 부품도 스스로 처리…한단계 더 진화한 아틀라스",
+      "url": "https://n.news.naver.com/mnews/article/001/0016504247"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5106.83,
+      "value": 5039.69,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 735.68,
+      "value": 732.52,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 23448.5,
-      "change": 342.07,
-      "change_pct": 1.48
+      "value": 24420.18,
+      "change": 971.68,
+      "change_pct": 4.14
     },
     "usdkrw": {
-      "value": 1353.38,
-      "change": 12.49,
-      "change_pct": 0.93
+      "value": 1339.97,
+      "change": -0.92,
+      "change_pct": -0.07
     }
   },
   "gold": {
-    "price_usd": 3684.2,
-    "price_krw": 4986122,
-    "change": -53.9,
-    "change_pct": -1.44
+    "price_usd": 3713.2,
+    "price_krw": 4975576,
+    "change": 74.4,
+    "change_pct": 2.04
   },
-  "updated": "2026-12-17 10:38",
+  "updated": "2026-12-18 08:58",
   "error": null
 }
