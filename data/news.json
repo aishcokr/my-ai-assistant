@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "한 총리 “북극항로, 해상 공급망 다변화 기회…지역 균형발전에 중요”",
-      "url": "https://n.news.naver.com/mnews/article/056/0012315333"
+      "title": "국내 주식 20조 원 가까이 판 외국인… 채권 시장선 2920억 원 순투자",
+      "url": "https://n.news.naver.com/mnews/article/022/0004184038"
     },
     {
-      "title": "AI 거품론에 짓눌렸던 반도체주 급등…나스닥 4.14%↑",
-      "url": "https://n.news.naver.com/mnews/article/119/0003167857"
+      "title": "매출 366% 뛴 마이크론, 주가는 6% 급락…메모리 호황 ‘피크아웃’ 우려",
+      "url": "https://n.news.naver.com/mnews/article/032/0003489857"
     },
     {
-      "title": "HUG ‘전월세 안심신탁’ 첫 계약…매달 143만원 수익 예상",
-      "url": "https://n.news.naver.com/mnews/article/018/0006427044"
+      "title": "정부, 대미투자 1호에 76억달러 추가 송금…총 100억달러(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016507392"
     },
     {
-      "title": "근조화환 뜬 한은 ‘지방 이전’ 반발…與 “지켜야 할 선 있다” 경고",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573251"
+      "title": "새만금 AI 데이터센터, 10조로 '판' 커졌다…현대차그룹 세부 투자협약",
+      "url": "https://n.news.naver.com/mnews/article/031/0001085219"
     },
     {
-      "title": "지난해 부동산서비스업 사업체 수·매출액 모두 감소",
-      "url": "https://n.news.naver.com/mnews/article/052/0002448511"
+      "title": "서울·경기 토허구역 6개월 연장…규제지역도 유지",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367344"
     },
     {
-      "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료",
-      "url": "https://n.news.naver.com/mnews/article/056/0012315397"
+      "title": "‘존경하는 리더 1위’ 올해도 이재용…2위는 바뀌었다",
+      "url": "https://n.news.naver.com/mnews/article/022/0004184129"
     },
     {
-      "title": "열성팬 일본 몰려가… 색동 날개의 마지막 비행",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016052"
+      "title": "\"테일러메이드 경영권보다 투자 실익\"…F&F,  조 단위 자금 어디로 [fn마켓워치]",
+      "url": "https://n.news.naver.com/mnews/article/014/0005621425"
     },
     {
-      "title": "육아휴직자 28만명 역대 최대…3명 중 1명은 아빠",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573353"
+      "title": "\"오늘은 지방이전, 내일은 금리 개입?\" 부글부글…외신은 '환율·금리' 짚었다",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276680"
     },
     {
-      "title": "아시아나항공 품은 ‘통합 대한항공’ 인천공항서 공식 출범",
-      "url": "https://n.news.naver.com/mnews/article/032/0003489596"
+      "title": "우리금융, 정보보호센터 신설…포용금융·AI 전환 강화",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508327"
     },
     {
-      "title": "떨어뜨린 부품도 스스로 처리…한단계 더 진화한 아틀라스",
-      "url": "https://n.news.naver.com/mnews/article/001/0016504247"
+      "title": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508479"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5039.69,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 732.52,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14
+      "value": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1339.97,
-      "change": -0.92,
-      "change_pct": -0.07
+      "value": 1344.02,
+      "change": -9.18,
+      "change_pct": -0.68
     }
   },
   "gold": {
-    "price_usd": 3713.2,
-    "price_krw": 4975576,
-    "change": 74.4,
-    "change_pct": 2.04
+    "price_usd": 3675.1,
+    "price_krw": 4939408,
+    "change": -59.5,
+    "change_pct": -1.59
   },
-  "updated": "2026-12-18 08:58",
+  "updated": "2026-12-19 08:57",
   "error": null
 }
