@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "국내 주식 20조 원 가까이 판 외국인… 채권 시장선 2920억 원 순투자",
-      "url": "https://n.news.naver.com/mnews/article/022/0004184038"
+      "title": "李대통령 \"한은도 예외 없다\"…지방 이전 반발에 \"국가 정책 협조를\"",
+      "url": "https://n.news.naver.com/mnews/article/586/0000144714"
     },
     {
-      "title": "매출 366% 뛴 마이크론, 주가는 6% 급락…메모리 호황 ‘피크아웃’ 우려",
-      "url": "https://n.news.naver.com/mnews/article/032/0003489857"
+      "title": "\"1년 내 50%, 2년 뒤 80% 하락\"…삼전·하닉 30년간 탈출 못 한다는 이 사람",
+      "url": "https://n.news.naver.com/mnews/article/421/0009353874"
     },
     {
-      "title": "정부, 대미투자 1호에 76억달러 추가 송금…총 100억달러(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016507392"
+      "title": "\"고약한 폐습 못버린 건\"…'땅콩회항' 박창진 '찐댄 망시' 논란 직격",
+      "url": "https://n.news.naver.com/mnews/article/421/0009353879"
     },
     {
-      "title": "새만금 AI 데이터센터, 10조로 '판' 커졌다…현대차그룹 세부 투자협약",
-      "url": "https://n.news.naver.com/mnews/article/031/0001085219"
+      "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508470"
     },
     {
-      "title": "서울·경기 토허구역 6개월 연장…규제지역도 유지",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367344"
+      "title": "유통가, 연말기념 캐릭터 팝업…홈파티 기획전[이번주뭘살까]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508625"
     },
     {
-      "title": "‘존경하는 리더 1위’ 올해도 이재용…2위는 바뀌었다",
-      "url": "https://n.news.naver.com/mnews/article/022/0004184129"
+      "title": "기름값 31주째 하락세…서울 휘발유 5주 연속 1,800원대",
+      "url": "https://n.news.naver.com/mnews/article/422/0000937864"
     },
     {
-      "title": "\"테일러메이드 경영권보다 투자 실익\"…F&F,  조 단위 자금 어디로 [fn마켓워치]",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621425"
+      "title": "美 130조 해법 이재용·5년 골든타임 경고 최태원·페루 조선 협력 정기선 [재계in]",
+      "url": "https://n.news.naver.com/mnews/article/119/0003168244"
     },
     {
-      "title": "\"오늘은 지방이전, 내일은 금리 개입?\" 부글부글…외신은 '환율·금리' 짚었다",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276680"
+      "title": "전세 씨가 마르더니…서울 아파트 월세 평균 170만 원 돌파",
+      "url": "https://n.news.naver.com/mnews/article/021/0002841170"
     },
     {
-      "title": "우리금융, 정보보호센터 신설…포용금융·AI 전환 강화",
-      "url": "https://n.news.naver.com/mnews/article/001/0016508327"
+      "title": "\"강남도 아니고 김포 아파트가 무려 41억?\"…감정가 6배 가격에 낙찰",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858525"
     },
     {
-      "title": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
-      "url": "https://n.news.naver.com/mnews/article/001/0016508479"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/448/0000658372"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5150.48,
+      "change": -3.18,
+      "change_pct": -0.06
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 746.92,
+      "change": 3.46,
+      "change_pct": 0.47
     },
     "nasdaq": {
       "value": 24888.18,
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1344.02,
-      "change": -9.18,
-      "change_pct": -0.68
+      "value": 1347.0,
+      "change": 8.2,
+      "change_pct": 0.61
     }
   },
   "gold": {
-    "price_usd": 3675.1,
-    "price_krw": 4939408,
-    "change": -59.5,
-    "change_pct": -1.59
+    "price_usd": 3677.9,
+    "price_krw": 4954131,
+    "change": -56.7,
+    "change_pct": -1.52
   },
-  "updated": "2026-12-19 08:57",
+  "updated": "2026-12-20 08:36",
   "error": null
 }
