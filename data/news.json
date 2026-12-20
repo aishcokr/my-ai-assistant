@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "李대통령 \"한은도 예외 없다\"…지방 이전 반발에 \"국가 정책 협조를\"",
-      "url": "https://n.news.naver.com/mnews/article/586/0000144714"
+      "title": "내일부터 5000원이면 개인회생·파산 ‘부채증명서’ 한 번에 발급",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212817"
     },
     {
-      "title": "\"1년 내 50%, 2년 뒤 80% 하락\"…삼전·하닉 30년간 탈출 못 한다는 이 사람",
-      "url": "https://n.news.naver.com/mnews/article/421/0009353874"
+      "title": "美 반도체 수출통제법 통과…코스피 불확실성 지속[마켓뷰]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016510378"
     },
     {
-      "title": "\"고약한 폐습 못버린 건\"…'땅콩회항' 박창진 '찐댄 망시' 논란 직격",
-      "url": "https://n.news.naver.com/mnews/article/421/0009353879"
+      "title": "11년 전 정의선의 승부수, 현대차가 여기까지 왔다",
+      "url": "https://n.news.naver.com/mnews/article/047/0002540177"
     },
     {
-      "title": "\"한은·금융 공공기관 이전, 서울 금융허브 경쟁력 약화 우려\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016508470"
+      "title": "D램 현물가 하락에도 내년 가격 상승률 전망 32%→41% 상향",
+      "url": "https://n.news.naver.com/mnews/article/082/0001412537"
     },
     {
-      "title": "유통가, 연말기념 캐릭터 팝업…홈파티 기획전[이번주뭘살까]",
-      "url": "https://n.news.naver.com/mnews/article/001/0016508625"
+      "title": "산타랠리, 코스피 말고 코스닥으로 오나…20년간 17번 앞섰다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006428452"
     },
     {
-      "title": "기름값 31주째 하락세…서울 휘발유 5주 연속 1,800원대",
-      "url": "https://n.news.naver.com/mnews/article/422/0000937864"
+      "title": "텐센트가 YG 주식 전량 팔았다는데…증권가 '반전 분석'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367860"
     },
     {
-      "title": "美 130조 해법 이재용·5년 골든타임 경고 최태원·페루 조선 협력 정기선 [재계in]",
-      "url": "https://n.news.naver.com/mnews/article/119/0003168244"
+      "title": "구글, 유럽서 1000억달러 벌고도…아일랜드 뺀 EU 법인세 3.6억달러",
+      "url": "https://n.news.naver.com/mnews/article/018/0006428401"
     },
     {
-      "title": "전세 씨가 마르더니…서울 아파트 월세 평균 170만 원 돌파",
-      "url": "https://n.news.naver.com/mnews/article/021/0002841170"
+      "title": "장위·신림 재개발 본궤도…서울 6969가구 공급 탄력[부동산360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002739400"
     },
     {
-      "title": "\"강남도 아니고 김포 아파트가 무려 41억?\"…감정가 6배 가격에 낙찰",
-      "url": "https://n.news.naver.com/mnews/article/277/0005858525"
+      "title": "한수원, 임직원 1만 7천 명 개인정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/056/0012316844"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/448/0000658372"
+      "title": "내년 '수출바우처' 역대 최대 949억 원… 업종별 맞춤 지원",
+      "url": "https://n.news.naver.com/mnews/article/469/0000972518"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1347.0,
-      "change": 8.2,
-      "change_pct": 0.61
+      "value": 1342.51,
+      "change": 3.71,
+      "change_pct": 0.28
     }
   },
   "gold": {
-    "price_usd": 3677.9,
-    "price_krw": 4954131,
-    "change": -56.7,
-    "change_pct": -1.52
+    "price_usd": 3690.2,
+    "price_krw": 4954130,
+    "change": 12.3,
+    "change_pct": 0.33
   },
-  "updated": "2026-12-20 08:36",
+  "updated": "2026-12-21 08:58",
   "error": null
 }
