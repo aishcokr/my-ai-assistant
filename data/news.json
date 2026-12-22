@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "내일부터 5000원이면 개인회생·파산 ‘부채증명서’ 한 번에 발급",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212817"
+      "title": "삼성전자, 상하좌우 감싸는 '3단 입체음향' 사운드바 공개",
+      "url": "https://n.news.naver.com/mnews/article/119/0003169075"
     },
     {
-      "title": "美 반도체 수출통제법 통과…코스피 불확실성 지속[마켓뷰]",
-      "url": "https://n.news.naver.com/mnews/article/001/0016510378"
+      "title": "정부 “올해 성장률 5년 만에 최고”... 취업자 증가는 3분의 1에 그쳐[2027 경제정책]",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213230"
     },
     {
-      "title": "11년 전 정의선의 승부수, 현대차가 여기까지 왔다",
-      "url": "https://n.news.naver.com/mnews/article/047/0002540177"
+      "title": "산타 랠리 시동 거나… 뉴욕증시 나흘 연속 상승, S&P500은 4거래일간 6.6% 올라",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016829"
     },
     {
-      "title": "D램 현물가 하락에도 내년 가격 상승률 전망 32%→41% 상향",
-      "url": "https://n.news.naver.com/mnews/article/082/0001412537"
+      "title": "천안 동천안산단, 충남경제자유구역 지정…2029년 준공 목표",
+      "url": "https://n.news.naver.com/mnews/article/001/0016512235"
     },
     {
-      "title": "산타랠리, 코스피 말고 코스닥으로 오나…20년간 17번 앞섰다",
-      "url": "https://n.news.naver.com/mnews/article/018/0006428452"
+      "title": "애플·MS 제치는 마이크론…내년 메모리 3사 영업익 1400조원 시대 연다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006428898"
     },
     {
-      "title": "텐센트가 YG 주식 전량 팔았다는데…증권가 '반전 분석'",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367860"
+      "title": "중기부, 내년 R&D 역대 최대 2.6조원 투입…‘돈이 되는 R&D’ 생태계 구축",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213251"
     },
     {
-      "title": "구글, 유럽서 1000억달러 벌고도…아일랜드 뺀 EU 법인세 3.6억달러",
-      "url": "https://n.news.naver.com/mnews/article/018/0006428401"
+      "title": "삼성전자 노태문 \"가전·모바일 기기 전반에 에이전틱 AI 적용\"",
+      "url": "https://n.news.naver.com/mnews/article/079/0004222703"
     },
     {
-      "title": "장위·신림 재개발 본궤도…서울 6969가구 공급 탄력[부동산360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002739400"
+      "title": "GS건설·포스코이앤씨, 필리핀서 5719억원 규모 도로공사 수주",
+      "url": "https://n.news.naver.com/mnews/article/031/0001086061"
     },
     {
-      "title": "한수원, 임직원 1만 7천 명 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/056/0012316844"
+      "title": "한은 노조 \"이전 시 총파업\" vs 靑 \"예외 없다\"",
+      "url": "https://n.news.naver.com/mnews/article/014/0005622529"
     },
     {
-      "title": "내년 '수출바우처' 역대 최대 949억 원… 업종별 맞춤 지원",
-      "url": "https://n.news.naver.com/mnews/article/469/0000972518"
+      "title": "에이피알, CES 2027서 미용 의료기기 '맥스트리' 공개",
+      "url": "https://n.news.naver.com/mnews/article/014/0005622748"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5150.48,
-      "change": -3.18,
-      "change_pct": -0.06
+      "value": 5211.9,
+      "change": -78.44,
+      "change_pct": -1.48
     },
     "kosdaq": {
-      "value": 746.92,
-      "change": 3.46,
-      "change_pct": 0.47
+      "value": 750.63,
+      "change": -8.56,
+      "change_pct": -1.13
     },
     "nasdaq": {
-      "value": 24888.18,
-      "change": 468.0,
-      "change_pct": 1.92
+      "value": 25017.28,
+      "change": 129.1,
+      "change_pct": 0.52
     },
     "usdkrw": {
-      "value": 1342.51,
-      "change": 3.71,
-      "change_pct": 0.28
+      "value": 1337.68,
+      "change": -4.72,
+      "change_pct": -0.35
     }
   },
   "gold": {
-    "price_usd": 3690.2,
-    "price_krw": 4954130,
-    "change": 12.3,
-    "change_pct": 0.33
+    "price_usd": 3633.4,
+    "price_krw": 4860326,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-21 08:58",
+  "updated": "2026-12-22 11:26",
   "error": null
 }
