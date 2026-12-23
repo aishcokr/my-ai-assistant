@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "삼성전자, 상하좌우 감싸는 '3단 입체음향' 사운드바 공개",
-      "url": "https://n.news.naver.com/mnews/article/119/0003169075"
+      "title": "'연봉 1.6억' 중산층도 공공임대 산다...자녀 수 따라 최장 20년 거주",
+      "url": "https://n.news.naver.com/mnews/article/008/0005459193"
     },
     {
-      "title": "정부 “올해 성장률 5년 만에 최고”... 취업자 증가는 3분의 1에 그쳐[2027 경제정책]",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213230"
+      "title": "전자복권 7종 없애고 ‘데일리볼’ 출시…로또 당첨자, 직접 은행 안 가도 된다",
+      "url": "https://n.news.naver.com/mnews/article/081/0003711363"
     },
     {
-      "title": "산타 랠리 시동 거나… 뉴욕증시 나흘 연속 상승, S&P500은 4거래일간 6.6% 올라",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016829"
+      "title": "삼성전자 “내년 TV·가전·스마트폰에 에이전틱 AI 전면 적용”",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016845"
     },
     {
-      "title": "천안 동천안산단, 충남경제자유구역 지정…2029년 준공 목표",
-      "url": "https://n.news.naver.com/mnews/article/001/0016512235"
+      "title": "돈 찍어 서민금융 지원?…정부, 한은 발권력 활용도 검토했다",
+      "url": "https://n.news.naver.com/mnews/article/422/0000938988"
     },
     {
-      "title": "애플·MS 제치는 마이크론…내년 메모리 3사 영업익 1400조원 시대 연다",
-      "url": "https://n.news.naver.com/mnews/article/018/0006428898"
+      "title": "내년 140만명에 저리대출 공급…코로나 연체 빚 5조원 조정",
+      "url": "https://n.news.naver.com/mnews/article/009/0005781173"
     },
     {
-      "title": "중기부, 내년 R&D 역대 최대 2.6조원 투입…‘돈이 되는 R&D’ 생태계 구축",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213251"
+      "title": "광주역 철길 2.1㎞ 지하화…AI·주거 복합개발 구상(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016514392"
     },
     {
-      "title": "삼성전자 노태문 \"가전·모바일 기기 전반에 에이전틱 AI 적용\"",
-      "url": "https://n.news.naver.com/mnews/article/079/0004222703"
+      "title": "기아 PV5, 글로벌 누적 판매 7만대 돌파…전기 밴 시장 입지 확대",
+      "url": "https://n.news.naver.com/mnews/article/277/0005859993"
     },
     {
-      "title": "GS건설·포스코이앤씨, 필리핀서 5719억원 규모 도로공사 수주",
-      "url": "https://n.news.naver.com/mnews/article/031/0001086061"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/437/0000526912"
     },
     {
-      "title": "한은 노조 \"이전 시 총파업\" vs 靑 \"예외 없다\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005622529"
+      "title": "강릉시, 양양~상하이 취항 연계 관광상품 개발",
+      "url": "https://n.news.naver.com/mnews/article/654/0000218615"
     },
     {
-      "title": "에이피알, CES 2027서 미용 의료기기 '맥스트리' 공개",
-      "url": "https://n.news.naver.com/mnews/article/014/0005622748"
+      "title": "삼성디스플레이, 역대 가장 밝은 QD-OLED 공개⋯83형까지 확대",
+      "url": "https://n.news.naver.com/mnews/article/031/0001086429"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5211.9,
-      "change": -78.44,
-      "change_pct": -1.48
+      "value": 5293.72,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 750.63,
-      "change": -8.56,
-      "change_pct": -1.13
+      "value": 744.22,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25017.28,
-      "change": 129.1,
-      "change_pct": 0.52
+      "value": 24745.98,
+      "change": -271.3,
+      "change_pct": -1.08
     },
     "usdkrw": {
-      "value": 1337.68,
-      "change": -4.72,
-      "change_pct": -0.35
+      "value": 1337.58,
+      "change": 6.07,
+      "change_pct": 0.46
     }
   },
   "gold": {
-    "price_usd": 3633.4,
-    "price_krw": 4860326,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3616.9,
+    "price_krw": 4837892,
+    "change": -19.0,
+    "change_pct": -0.52
   },
-  "updated": "2026-12-22 11:26",
+  "updated": "2026-12-23 09:49",
   "error": null
 }
