@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "지난해 ‘매출 0원’ 사업자 36만명 육박···4명 중 3명은 월평균 사업소득 100만원 미만",
-      "url": "https://n.news.naver.com/mnews/article/032/0003490986"
+      "title": "국민연금, 내년 국내주식 허용범위 축소…상한 24.8%",
+      "url": "https://n.news.naver.com/mnews/article/656/0000196561"
     },
     {
-      "title": "한은 결국 세종행…'경제수도 서울' 육성에 금감원·국책은행 잔류(종합)",
-      "url": "https://n.news.naver.com/mnews/article/277/0005860190"
+      "title": "'갑질 논란' 이해욱, 이사회서 사과...노조 \"28일 고소\"",
+      "url": "https://n.news.naver.com/mnews/article/052/0002451486"
     },
     {
-      "title": "신한금융, 내년 키워드는 '자본시장 경쟁력 강화'·'정보보호'",
-      "url": "https://n.news.naver.com/mnews/article/018/0006430181"
+      "title": "공공기관 이전계획 확정했지만…입법·협의 '산 넘어 산'",
+      "url": "https://n.news.naver.com/mnews/article/417/0001169157"
     },
     {
-      "title": "석 달째 식는 소비심리…\"비관적 경기판단 늘어\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006430336"
+      "title": "은행연합회도 해킹…대출모집인 5만9천명 정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/032/0003491168"
     },
     {
-      "title": "의료용 대마, 국내 재배 길 열린다",
-      "url": "https://n.news.naver.com/mnews/article/025/0003574808"
+      "title": "한은 노조 \"지방 이전 추진 과정 진상 규명해야\" 국정조사 요구",
+      "url": "https://n.news.naver.com/mnews/article/052/0002451424"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012318875"
+      "title": "석유 최고가격 동결…휘발유 1724원·경유 1713원",
+      "url": "https://n.news.naver.com/mnews/article/629/0000565300"
     },
     {
-      "title": "하반기 3차례 기준금리 인상…저신용 자영업자 이자부담 20% 뛰었다",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740797"
+      "title": "강태영 NH농협은행장 1년 연임…역대 2번째 연임",
+      "url": "https://n.news.naver.com/mnews/article/001/0016518436"
     },
     {
-      "title": "3분기 건설계약 77.1조원, 28% 증가…반도체·주택이 견인",
-      "url": "https://n.news.naver.com/mnews/article/014/0005624057"
+      "title": "제주 청소년 봉사단체 '온기', 취약계층 연탄 배달 '따뜻한 연말'",
+      "url": "https://n.news.naver.com/mnews/article/277/0005860944"
     },
     {
-      "title": "하정우 결혼식 샴페인 편의점서 만난다…세븐일레븐, 전국 출시",
-      "url": "https://n.news.naver.com/mnews/article/421/0009362948"
+      "title": "농협금융 차기 회장에 이세훈 금감원 부원장",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369249"
     },
     {
-      "title": "피치, 韓 신용등급 ‘AA-’ 유지…내년 3.7% 성장·재정건전성 개선 전망",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741129"
+      "title": "SK, 연말 이웃사랑 성금 400억원 기부⋯지난해의 두 배",
+      "url": "https://n.news.naver.com/mnews/article/031/0001086997"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5279.09,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 742.36,
+      "value": 740.53,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14
+      "value": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.47,
-      "change": 0.14,
-      "change_pct": 0.01
+      "value": 1333.02,
+      "change": -3.23,
+      "change_pct": -0.24
     }
   },
   "gold": {
-    "price_usd": 3629.1,
-    "price_krw": 4850183,
-    "change": 21.8,
-    "change_pct": 0.6
+    "price_usd": 3646.7,
+    "price_krw": 4861123,
+    "change": 28.1,
+    "change_pct": 0.78
   },
-  "updated": "2026-12-24 09:57",
+  "updated": "2026-12-25 09:55",
   "error": null
 }
