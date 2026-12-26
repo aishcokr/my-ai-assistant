@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "국민연금, 내년 국내주식 허용범위 축소…상한 24.8%",
-      "url": "https://n.news.naver.com/mnews/article/656/0000196561"
+      "title": "관세청 세관신고 웹사이트 해킹…86만 명 개인정보 유출 추정",
+      "url": "https://n.news.naver.com/mnews/article/056/0012320484"
     },
     {
-      "title": "'갑질 논란' 이해욱, 이사회서 사과...노조 \"28일 고소\"",
-      "url": "https://n.news.naver.com/mnews/article/052/0002451486"
+      "title": "모르면 줄줄 새는 보험료…실손보험료 연 186만원 아끼는 방법",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369774"
     },
     {
-      "title": "공공기관 이전계획 확정했지만…입법·협의 '산 넘어 산'",
-      "url": "https://n.news.naver.com/mnews/article/417/0001169157"
+      "title": "연봉 1억 ‘신의 직장’ 합격했는데 “안 가렵니다”…첫 출근 코앞에 두고 줄줄이 입사 포기",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696625"
     },
     {
-      "title": "은행연합회도 해킹…대출모집인 5만9천명 정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/032/0003491168"
+      "title": "올해 마지막 주말…연말 홈파티·팝업스토어 풍성[이번주뭘살까]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016520663"
     },
     {
-      "title": "한은 노조 \"지방 이전 추진 과정 진상 규명해야\" 국정조사 요구",
-      "url": "https://n.news.naver.com/mnews/article/052/0002451424"
+      "title": "유럽 자동차 시장서 연간 전기차 판매량 300만대 첫 돌파",
+      "url": "https://n.news.naver.com/mnews/article/079/0004223945"
     },
     {
-      "title": "석유 최고가격 동결…휘발유 1724원·경유 1713원",
-      "url": "https://n.news.naver.com/mnews/article/629/0000565300"
+      "title": "“삼전 배당 받으려면 월요일이 마지막”…연말 배당주 투자법[이런국장 저런주식]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696561"
     },
     {
-      "title": "강태영 NH농협은행장 1년 연임…역대 2번째 연임",
-      "url": "https://n.news.naver.com/mnews/article/001/0016518436"
+      "title": "‘경제수도 서울’의 선택적 잣대 논란[이호연의 D톡스]",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253364"
     },
     {
-      "title": "제주 청소년 봉사단체 '온기', 취약계층 연탄 배달 '따뜻한 연말'",
-      "url": "https://n.news.naver.com/mnews/article/277/0005860944"
+      "title": "올해 달러 7.9% 뛰었다...원화는 7.8% 상승",
+      "url": "https://n.news.naver.com/mnews/article/052/0002451773"
     },
     {
-      "title": "농협금융 차기 회장에 이세훈 금감원 부원장",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369249"
+      "title": "버터떡 10일·두쫀쿠 17일…올해 뜬 디저트 '반짝 유행'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369795"
     },
     {
-      "title": "SK, 연말 이웃사랑 성금 400억원 기부⋯지난해의 두 배",
-      "url": "https://n.news.naver.com/mnews/article/031/0001086997"
+      "title": "HBM4가 바꾼 판도…내년 1위 탈환 노리는 삼성전자",
+      "url": "https://n.news.naver.com/mnews/article/277/0005861078"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44
     },
     "kosdaq": {
-      "value": 740.53,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 737.23,
+      "change": -3.3,
+      "change_pct": -0.45
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1333.02,
-      "change": -3.23,
-      "change_pct": -0.24
+      "value": 1336.25,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4861123,
+    "price_krw": 4872902,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-25 09:55",
+  "updated": "2026-12-26 09:41",
   "error": null
 }
