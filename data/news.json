@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "관세청 세관신고 웹사이트 해킹…86만 명 개인정보 유출 추정",
-      "url": "https://n.news.naver.com/mnews/article/056/0012320484"
+      "title": "은행 빚 못 갚고 카드 돌려막기…서민·자영업 부채 ‘적신호’",
+      "url": "https://n.news.naver.com/mnews/article/119/0003170858"
     },
     {
-      "title": "모르면 줄줄 새는 보험료…실손보험료 연 186만원 아끼는 방법",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369774"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/052/0002451937"
     },
     {
-      "title": "연봉 1억 ‘신의 직장’ 합격했는데 “안 가렵니다”…첫 출근 코앞에 두고 줄줄이 입사 포기",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696625"
+      "title": "“美주식 아직 안 팔았는데”…서학개미 절세 기회 딱 2거래일 남았다 [코주부]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696650"
+    },
+    {
+      "title": "해리포터까지 불러온 올리브영…IP 협업 흥행 이어갈까",
+      "url": "https://n.news.naver.com/mnews/article/003/0014407127"
+    },
+    {
+      "title": "대통령·장관, 전월세 매물 늘고 있다지만… 주산연 “내년에도 수도권 전월셋값 상승”",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017616"
+    },
+    {
+      "title": "\"서울 못 떠나\"…한은, 부총재 중심 총괄대응 TF 구성",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277590"
+    },
+    {
+      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
+      "url": "https://n.news.naver.com/mnews/article/001/0016520737"
     },
     {
       "title": "올해 마지막 주말…연말 홈파티·팝업스토어 풍성[이번주뭘살까]",
       "url": "https://n.news.naver.com/mnews/article/001/0016520663"
     },
     {
-      "title": "유럽 자동차 시장서 연간 전기차 판매량 300만대 첫 돌파",
-      "url": "https://n.news.naver.com/mnews/article/079/0004223945"
+      "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
+      "url": "https://n.news.naver.com/mnews/article/001/0016520666"
     },
     {
-      "title": "“삼전 배당 받으려면 월요일이 마지막”…연말 배당주 투자법[이런국장 저런주식]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696561"
-    },
-    {
-      "title": "‘경제수도 서울’의 선택적 잣대 논란[이호연의 D톡스]",
-      "url": "https://n.news.naver.com/mnews/article/138/0002253364"
-    },
-    {
-      "title": "올해 달러 7.9% 뛰었다...원화는 7.8% 상승",
-      "url": "https://n.news.naver.com/mnews/article/052/0002451773"
-    },
-    {
-      "title": "버터떡 10일·두쫀쿠 17일…올해 뜬 디저트 '반짝 유행'",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369795"
-    },
-    {
-      "title": "HBM4가 바꾼 판도…내년 1위 탈환 노리는 삼성전자",
-      "url": "https://n.news.naver.com/mnews/article/277/0005861078"
+      "title": "4000만원대 PHEV로 돌아온 렉스턴, 허리 펴고 일하는 기아 PV5",
+      "url": "https://n.news.naver.com/mnews/hotissue/article/119/0003170851?type=series&cid=2001530"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.25,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1332.78,
+      "change": -3.47,
+      "change_pct": -0.26
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4872902,
+    "price_krw": 4860248,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-26 09:41",
+  "updated": "2026-12-27 09:11",
   "error": null
 }
