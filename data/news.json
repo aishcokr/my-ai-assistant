@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "SK하이닉스, 7세대 고대역폭메모리 HBM4E 개발 완료…양산 개시",
-      "url": "https://n.news.naver.com/mnews/article/001/0016521394"
+      "title": "주식 재산만 1조원 육박…신동빈 제친 '양띠 부자' 누구길래",
+      "url": "https://n.news.naver.com/mnews/article/015/0005370721"
     },
     {
-      "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
-      "url": "https://n.news.naver.com/mnews/article/092/0002451024"
+      "title": "美 쿠바 공습·배당락에도 코스피 5200선 회복…반발 매수세 유입 [마켓시그널]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004697434"
     },
     {
-      "title": "이재용, 1월2일 사장단 만찬…새해 사업 방향 점검",
-      "url": "https://n.news.naver.com/mnews/article/008/0005460513"
+      "title": "“보험사 해약환급금준비금 부담 완화…사업비 지출 규제는 강화”",
+      "url": "https://n.news.naver.com/mnews/article/056/0012321286"
     },
     {
-      "title": "\"15분간 굽기만 했는데\" 이순채가 쏘아올린 '대박'…이삭토스트 주간 매출 71.5% 급등",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107631"
+      "title": "쿠팡, 아이쇼스피드 '발룬' 국내 정식 출시",
+      "url": "https://n.news.naver.com/mnews/article/092/0002451216"
     },
     {
-      "title": "코인 1158억 피해에 기업·대학까지…연휴도 쉬지 않는 해커들 [팩플]",
-      "url": "https://n.news.naver.com/mnews/article/025/0003575418"
+      "title": "셀트리온, 항암제 이어 자가면역질환 신약 개발⋯한·미 임상 1상 신청",
+      "url": "https://n.news.naver.com/mnews/article/296/0000109186"
     },
     {
-      "title": "진에어, 베트남 하늘길 넓힌다…인천~호찌민 노선 매일 운항",
-      "url": "https://n.news.naver.com/mnews/article/277/0005861335"
+      "title": "11월 서울 원룸 전세 2.1억·월세 71만원…6개월 만에 동반 상승",
+      "url": "https://n.news.naver.com/mnews/article/421/0009369285"
     },
     {
-      "title": "지방 이전 논란에 한은 TF 가동…6개 기관 노조 연대 대응까지 [Pick코노미]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696978"
+      "title": "한화시스템, ‘자율전투 AI’ 개발 착수… 무인차·드론이 스스로 판단해 임무 수행",
+      "url": "https://n.news.naver.com/mnews/article/366/0001214527"
     },
     {
-      "title": "자영업자 “코로나때보다 힘들어” 대출 연체율 사상 최고에 투잡까지",
-      "url": "https://n.news.naver.com/mnews/article/020/0003772774"
+      "title": "올해 코스닥 신규 상장 12년만 최저…AI·방산·우주 기업↑",
+      "url": "https://n.news.naver.com/mnews/article/001/0016524953"
     },
     {
-      "title": "70년생 이후 오너 일가 임원 10명 중 8명은 사장급 이상",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431166"
+      "title": "아파트 단지내 공공보행통로, 외부인에 상시 개방 의무화",
+      "url": "https://n.news.naver.com/mnews/article/020/0003773133"
     },
     {
-      "title": "지난해 국내 벤처 기업 매출 251조 원…고용 규모 4대 그룹 웃돌아",
-      "url": "https://n.news.naver.com/mnews/article/056/0012320865"
+      "title": "금감원, NH금융도 CEO 선임 절차 점검한다…'봐주기' 의혹 일축",
+      "url": "https://n.news.naver.com/mnews/article/119/0003171670"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5171.34,
-      "change": -75.09,
-      "change_pct": -1.43
+      "value": 5214.61,
+      "change": 75.52,
+      "change_pct": 1.47
     },
     "kosdaq": {
-      "value": 730.16,
-      "change": -7.07,
-      "change_pct": -0.96
+      "value": 750.37,
+      "change": 12.67,
+      "change_pct": 1.72
     },
     "nasdaq": {
-      "value": 25187.15,
-      "change": 158.19,
-      "change_pct": 0.63
+      "value": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38
     },
     "usdkrw": {
-      "value": 1335.64,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1334.78,
+      "change": 1.53,
+      "change_pct": 0.11
     }
   },
   "gold": {
-    "price_usd": 3635.1,
-    "price_krw": 4855185,
-    "change": -11.6,
-    "change_pct": -0.32
+    "price_usd": 3620.9,
+    "price_krw": 4833104,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-28 09:20",
+  "updated": "2026-12-29 12:17",
   "error": null
 }
