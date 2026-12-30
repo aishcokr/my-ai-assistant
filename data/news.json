@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "주식 재산만 1조원 육박…신동빈 제친 '양띠 부자' 누구길래",
-      "url": "https://n.news.naver.com/mnews/article/015/0005370721"
+      "title": "가맹본부, 점주 10%만 모여도 협상 의무…협의 불응땐 시정명령",
+      "url": "https://n.news.naver.com/mnews/article/421/0009370109"
     },
     {
-      "title": "美 쿠바 공습·배당락에도 코스피 5200선 회복…반발 매수세 유입 [마켓시그널]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004697434"
+      "title": "신규 가계대출 절반이 5%대…경기둔화 우려 ‘고정 주담대’ 금리는 떨어져",
+      "url": "https://n.news.naver.com/mnews/article/011/0004697515"
     },
     {
-      "title": "“보험사 해약환급금준비금 부담 완화…사업비 지출 규제는 강화”",
-      "url": "https://n.news.naver.com/mnews/article/056/0012321286"
+      "title": "광명시·기후부· 5개사 '녹색배달' 협약…최대 256만원 지원",
+      "url": "https://n.news.naver.com/mnews/article/001/0016527171"
     },
     {
-      "title": "쿠팡, 아이쇼스피드 '발룬' 국내 정식 출시",
-      "url": "https://n.news.naver.com/mnews/article/092/0002451216"
+      "title": "기업 체감경기 2년새 최악… 새해엔 더 춥다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005461671"
     },
     {
-      "title": "셀트리온, 항암제 이어 자가면역질환 신약 개발⋯한·미 임상 1상 신청",
-      "url": "https://n.news.naver.com/mnews/article/296/0000109186"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/437/0000527893"
     },
     {
-      "title": "11월 서울 원룸 전세 2.1억·월세 71만원…6개월 만에 동반 상승",
-      "url": "https://n.news.naver.com/mnews/article/421/0009369285"
+      "title": "올해 마지막 거래일…코스피 장 초반 1% 하락",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862400"
     },
     {
-      "title": "한화시스템, ‘자율전투 AI’ 개발 착수… 무인차·드론이 스스로 판단해 임무 수행",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214527"
+      "title": "이 대통령 \"직장인 유리지갑, 스텔스 증세로 너무 가벼워져…더 방치 못해\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014413257"
     },
     {
-      "title": "올해 코스닥 신규 상장 12년만 최저…AI·방산·우주 기업↑",
-      "url": "https://n.news.naver.com/mnews/article/001/0016524953"
+      "title": "금융위, AI 에이전트 금융거래 내년 1분기 실증",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432644"
     },
     {
-      "title": "아파트 단지내 공공보행통로, 외부인에 상시 개방 의무화",
-      "url": "https://n.news.naver.com/mnews/article/020/0003773133"
+      "title": "백화점 3사, 새해 첫 할인 행사 돌입...최대 70% 할인",
+      "url": "https://n.news.naver.com/mnews/article/008/0005461816"
     },
     {
-      "title": "금감원, NH금융도 CEO 선임 절차 점검한다…'봐주기' 의혹 일축",
-      "url": "https://n.news.naver.com/mnews/article/119/0003171670"
+      "title": "국산 첫 CAR-T 치료제 '림카토' 건보 적용 후 첫 환자 투여",
+      "url": "https://n.news.naver.com/mnews/article/421/0009371821"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5214.61,
-      "change": 75.52,
-      "change_pct": 1.47
+      "value": 5151.09,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 750.37,
-      "change": 12.67,
-      "change_pct": 1.72
+      "value": 766.66,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38
+      "value": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61
     },
     "usdkrw": {
-      "value": 1334.78,
-      "change": 1.53,
-      "change_pct": 0.11
+      "value": 1336.28,
+      "change": -0.86,
+      "change_pct": -0.06
     }
   },
   "gold": {
-    "price_usd": 3620.9,
-    "price_krw": 4833104,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3557.8,
+    "price_krw": 4754217,
+    "change": -45.3,
+    "change_pct": -1.26
   },
-  "updated": "2026-12-29 12:17",
+  "updated": "2026-12-30 10:43",
   "error": null
 }
