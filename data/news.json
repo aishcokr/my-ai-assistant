@@ -1,66 +1,66 @@
 {
   "news": [
     {
-      "title": "가맹본부, 점주 10%만 모여도 협상 의무…협의 불응땐 시정명령",
-      "url": "https://n.news.naver.com/mnews/article/421/0009370109"
+      "title": "[속보]올해 소비자물가 상승률 2.7%···3년 만에 최고",
+      "url": "https://n.news.naver.com/mnews/article/032/0003492374"
     },
     {
-      "title": "신규 가계대출 절반이 5%대…경기둔화 우려 ‘고정 주담대’ 금리는 떨어져",
-      "url": "https://n.news.naver.com/mnews/article/011/0004697515"
+      "title": "'강남 1호' 반포현대 재초환 부담금 부과…1인당 2억1천850만원",
+      "url": "https://n.news.naver.com/mnews/article/001/0016529078"
     },
     {
-      "title": "광명시·기후부· 5개사 '녹색배달' 협약…최대 256만원 지원",
-      "url": "https://n.news.naver.com/mnews/article/001/0016527171"
+      "title": "근로장려금 대상·지급액 확대…월세공제 한도 늘려[새해 달라지는 것]",
+      "url": "https://n.news.naver.com/mnews/article/001/0016529396"
     },
     {
-      "title": "기업 체감경기 2년새 최악… 새해엔 더 춥다",
-      "url": "https://n.news.naver.com/mnews/article/008/0005461671"
+      "title": "뉴욕증시, 연준 추가 인상 예고 속 사흘째 하락 마감",
+      "url": "https://n.news.naver.com/mnews/article/366/0001215016"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/437/0000527893"
+      "title": "HD현대중공업 노사, 조선업계 최초 '산업전환 특별협약' 체결",
+      "url": "https://n.news.naver.com/mnews/article/123/0002397202"
     },
     {
-      "title": "올해 마지막 거래일…코스피 장 초반 1% 하락",
-      "url": "https://n.news.naver.com/mnews/article/277/0005862400"
+      "title": "방미통위, 유진 YTN 최다액출자자 변경승인처분 취소",
+      "url": "https://n.news.naver.com/mnews/article/437/0000528093"
     },
     {
-      "title": "이 대통령 \"직장인 유리지갑, 스텔스 증세로 너무 가벼워져…더 방치 못해\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014413257"
+      "title": "휠라 본사 인수한 ‘샐러리맨 신화’…윤윤수 명예회장 별세",
+      "url": "https://n.news.naver.com/mnews/article/025/0003576291"
     },
     {
-      "title": "금융위, AI 에이전트 금융거래 내년 1분기 실증",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432644"
+      "title": "진에어, 무료 기내 와이파이 확대…2027년 말 전 기재 장착",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253844"
     },
     {
-      "title": "백화점 3사, 새해 첫 할인 행사 돌입...최대 70% 할인",
-      "url": "https://n.news.naver.com/mnews/article/008/0005461816"
+      "title": "‘세계 최초 커피믹스 개발’ 김재명 동서 명예회장 별세",
+      "url": "https://n.news.naver.com/mnews/article/016/0002743703"
     },
     {
-      "title": "국산 첫 CAR-T 치료제 '림카토' 건보 적용 후 첫 환자 투여",
-      "url": "https://n.news.naver.com/mnews/article/421/0009371821"
+      "title": "신한금융, 지주·은행에 최고포용금융책임자 지정…취약계층 지원 강화",
+      "url": "https://n.news.naver.com/mnews/article/016/0002743768"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5151.09,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 766.66,
+      "value": 761.8,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24936.33,
-      "change": -154.3,
-      "change_pct": -0.61
+      "value": 24729.82,
+      "change": -206.51,
+      "change_pct": -0.83
     },
     "usdkrw": {
-      "value": 1336.28,
-      "change": -0.86,
-      "change_pct": -0.06
+      "value": 1332.43,
+      "change": 1.88,
+      "change_pct": 0.14
     }
   },
   "gold": {
@@ -69,6 +69,6 @@
     "change": -45.3,
     "change_pct": -1.26
   },
-  "updated": "2026-12-30 10:43",
+  "updated": "2026-12-31 10:22",
   "error": null
 }
